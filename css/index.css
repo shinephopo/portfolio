@@ -263,11 +263,26 @@ h2{
     margin: 10px 0;
 }
 @media(min-width:700px){
-    .myphoto{
-        width: 40%;
-        display: inline-block;
-    }
-    
+   #story{
+    display:flex;
+    gap:3%;
+    align-items:flex-start;
+}
+
+.myphoto{
+    flex:0 0 40%;
+    width:auto;
+    display:block;
+    float:none;
+}
+
+.text-box{
+    flex:1;
+    min-width:0;
+    width:auto;
+    float:none;
+    margin-left:0;
+}
     #info{
     display:flex;
     flex-wrap:wrap;
@@ -287,7 +302,6 @@ h2{
     flex:1 1 100%;
     clear:none;
     margin:0 0 50px;
-}
     }
     .hobby > div{
         margin-top: 30px;
@@ -357,6 +371,7 @@ h2{
     .hobby{
     max-width:none;
 }
+    #info > .career{margin-top:40px}
     .photo-hobby{
         height: 220px;
     }
