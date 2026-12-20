@@ -363,7 +363,7 @@ h2{
     #info{
     display:flex;
     flex-wrap:nowrap;
-    gap:48px;
+    gap:60px;
     align-items:stretch;
 }
 
