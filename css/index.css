@@ -315,7 +315,7 @@ h2{
         clear: both;
     }
     .career{
-        margin-left: 7%;
+        margin-left: 0%;
     }
     
     .explanation > h2{
@@ -333,20 +333,23 @@ h2{
         margin-top: 30px;
     }
     #info{
-        display: flex;
-        justify-content: space-between;
-        gap: 40px;
-    }
+    display:flex;
+    flex-wrap:nowrap;
+    gap:32px;
+    align-items:stretch;
+}
+    .skill, .career, .hobby{
+    flex:1 1 0;
+    min-width:0;
+    width:auto;
+    float:none;
+    margin:40px 0 50px;
+}
     .skill, .career{
-         width:auto;
-         max-width:none;
-         flex:0 0 320px;
-         float:none;
-         margin-left:0;
-    }
+    max-width:500px;
+}
     .hobby{
-      flex:1;
-      min-width:0;
+    max-width:none;
 }
     .photo-hobby{
         height: 220px;
