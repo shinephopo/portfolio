@@ -55,7 +55,6 @@ img{
     font-size: 32px;
     font-weight: 600;
     margin-top: 65px;
-    background-color: var(--liner-box);
     display: inline;
 }
 h1~p{
