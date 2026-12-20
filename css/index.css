@@ -301,10 +301,19 @@ h2{
     #info{
         display: flex;
         justify-content: space-between;
+        gap: 40px;
     }
-    .skill, .career, .hobby{
-        margin-top: 40px;
+    .skill, .career{
+         width:auto;
+         max-width:none;
+         flex:0 0 320px;
+         float:none;
+         margin-left:0;
     }
+    .hobby{
+      flex:1;
+      min-width:0;
+}
     .photo-hobby{
         height: 220px;
     }
