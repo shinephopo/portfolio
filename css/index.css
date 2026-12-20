@@ -286,16 +286,24 @@ h2{
     #info{
     display:flex;
     flex-wrap:wrap;
-    gap:32px;
+    gap:32px 48px;
     align-items:stretch;
 }
 
 .skill, .career{
-    flex:1 1 320px;
-    max-width:500px;
     width:auto;
     float:none;
     margin:40px 0 0;
+}
+
+.skill{
+    flex:1 1 280px;
+    max-width:420px;
+}
+
+.career{
+    flex:1 1 320px;
+    max-width:500px;
 }
 
 .hobby{
@@ -355,20 +363,29 @@ h2{
     #info{
     display:flex;
     flex-wrap:nowrap;
-    gap:32px;
+    gap:48px;
     align-items:stretch;
 }
-    .skill, .career, .hobby{
-    flex:1 1 0;
+
+.skill, .career, .hobby{
     min-width:0;
     width:auto;
     float:none;
     margin:40px 0 50px;
 }
-    .skill, .career{
+
+.skill{
+    flex:0 1 420px;
+    max-width:420px;
+}
+
+.career{
+    flex:1 1 0;
     max-width:500px;
 }
-    .hobby{
+
+.hobby{
+    flex:1 1 0;
     max-width:none;
 }
     #info > .career{margin-top:40px}
