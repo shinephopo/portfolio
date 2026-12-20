@@ -30,7 +30,7 @@ $('#menu-cancel').on('click',function(){
 });
         
 //타이핑 효과, 한글자씩 등장
-const content = "안녕하세요. 웹디자이너 신은지입니다."
+const content = "웹디자인부터 HTML/CSS, 인쇄 제작까지 한 흐름으로 맡는 6년차 디자이너"
 const text = document.querySelector(".text")
 let index = 0;
 
