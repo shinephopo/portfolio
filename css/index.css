@@ -93,14 +93,14 @@ dl > dd > span{
 .history{
     position:relative;
     border-left:none;
-    margin-top:42px;
+    margin-top:58px;
     padding-left:24px;
 }/* 위로 향하는 삼각형 */
 .history::before{
   content:"";
   position:absolute;
   left:0;
-  top:-20px;
+  top:-34px;
   transform:translateX(-50%);
   width:0;
   height:0;
@@ -114,7 +114,7 @@ dl > dd > span{
   content:"";
   position:absolute;
   left:0;
-  top:-10px;
+  top:-24px;
   bottom:0;
   width:2px;
   background:#3f3e3e;
