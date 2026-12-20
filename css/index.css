@@ -96,9 +96,9 @@ dl > dd > span{
     position: relative;
 }
 .history > li:first-child{
-    list-style-type: none;
-    position: relative;
-    left: -6px; top: -6px;
+    list-style-type: disc;
+    left: 15px;
+    top: 0;
 }
 .triangle{
     display: inline-block;
