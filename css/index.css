@@ -79,7 +79,7 @@ dl > dt{
 dl > dd{
     font-size: 14px;
     line-height: 16px;
-    margin-top: 5px;
+    margin-top: 15px;
     display: flex;
     justify-content: space-between;
 }
