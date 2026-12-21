@@ -1,4 +1,3 @@
-
 .banner{
     width: 100%;
     height: 500px;
@@ -33,7 +32,6 @@
     animation: cursor 0.2s ease infinite;
     vertical-align: middle;
 }
-
 .photo{
     width: 100%;
     display: block;
@@ -66,14 +64,13 @@ h1~p{
 .text-box p{
     word-break: keep-all;
 }
-
 /* skill */
 .can{
     background-color: var(--text-color);
 }
-dl > dt{ 
+dl > dt{
     margin: 20px 0 20px;
-    font-size: 20px; 
+    font-size: 20px;
     font-weight: 600;
 }
 dl > dd{
@@ -95,7 +92,7 @@ dl > dd > span{
     border-left:none;
     margin-top:58px;
     padding-left:24px;
-}/* 위로 향하는 삼각형 */
+}
 .history::before{
   content:"";
   position:absolute;
@@ -108,8 +105,6 @@ dl > dd > span{
   border-right:6px solid transparent;
   border-bottom:10px solid #3f3e3e;
 }
-
-/* 세로선 */
 .history::after{
   content:"";
   position:absolute;
@@ -120,7 +115,6 @@ dl > dd > span{
   background:#3f3e3e;
   transform:translateX(-50%);
 }
-
 .history > li,
 .history > li:first-child{
   list-style:none;
@@ -131,8 +125,6 @@ dl > dd > span{
   font-weight:600;
   color:var(--text-color);
 }
-
-/* 각 항목의 원 */
 .history > li::before{
   content:"";
   position:absolute;
@@ -144,7 +136,6 @@ dl > dd > span{
   background:#3f3e3e;
   transform:translateX(-50%);
 }
-
 .history > li > span{
   display:block;
   font-size:14px;
@@ -162,30 +153,25 @@ h2{
     gap:16px;
     margin-top:30px;
 }
-
 .hobby-box{
     min-width:0;
 }
-
 .hobby-photo{
     aspect-ratio:4 / 3;
     overflow:hidden;
     border-radius:8px;
     background-color:#f0f0f0;
 }
-
 .hobby-photo img{
     width:100%;
     height:100%;
     object-fit:cover;
     display:block;
 }
-
 .hobby-box h2{
     margin:12px 0 6px;
     font-size:17px;
 }
-
 .hobby-box p{
     font-size:14px;
     font-weight:300;
@@ -212,13 +198,13 @@ h2{
     background-color: #f0f0f0;
     padding-top: 3vh;
 }
-#webDesign > p, #event > p, #print > p,  #web > p{
+#webDesign > p, #event > p, #print > p, #web > p{
     margin: 10px 0 30px;
 }
 .web_works > li{
-    border-radius: 10px; 
+    border-radius: 10px;
     overflow: hidden;
-    width: 80vw; height: 160vw;;
+    width: 80vw; height: 160vw;
     display: flex;
     flex-direction: column;
 }
@@ -245,8 +231,201 @@ h2{
     font-weight: 300;
     margin-bottom: 15px;
 }
-
-#webDesign > ul > li,
+/* webDesign */
+.web-design-cards{
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+    gap:14px;
+    margin:30px 0 50px;
+    padding:0;
+    list-style:none;
+}
+.web-design-cards > li:last-child{
+    grid-column:span 2;
+}
+.web-design-cards > li:last-child .web-design-thumb{
+    aspect-ratio:2 / 1;
+}
+.web-design-card{
+    display:block;
+    width:100%;
+    padding:0;
+    border:0;
+    background:transparent;
+    color:inherit;
+    font:inherit;
+    text-align:left;
+}
+button.web-design-card{
+    cursor:pointer;
+}
+.web-design-thumb{
+    display:block;
+    aspect-ratio:1 / 1;
+    overflow:hidden;
+    border-radius:5px;
+    background-color:#dddddd;
+}
+.web-design-thumb img{
+    display:block;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:top center;
+}
+.web-design-label{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:10px;
+    padding:10px 2px 0;
+    font-size:14px;
+}
+.web-design-label strong{
+    font-weight:600;
+}
+.web-design-label small{
+    color:#888888;
+    font-size:11px;
+    white-space:nowrap;
+}
+/* 상세페이지 팝업 */
+body.detail-popup-open{
+    overflow:hidden;
+}
+.detail-popup{
+    display:none;
+    position:fixed;
+    inset:0;
+    z-index:9999;
+    padding:18px;
+    background:rgba(0,0,0,.72);
+    box-sizing:border-box;
+}
+.detail-popup.is-open{
+    display:block;
+}
+.detail-popup-panel{
+    width:100%;
+    max-width:1100px;
+    height:100%;
+    margin:0 auto;
+    padding:22px;
+    overflow-y:auto;
+    border-radius:16px;
+    background:#ffffff;
+    box-sizing:border-box;
+}
+.detail-popup-head,
+.detail-viewer-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:16px;
+}
+.detail-popup-head h2,
+.detail-viewer-head h2{
+    margin:0;
+    font-size:25px;
+    line-height:1.2;
+}
+.detail-meta{
+    display:flex;
+    flex-wrap:wrap;
+    gap:14px 22px;
+    margin-top:14px;
+    color:#666666;
+    font-size:12px;
+}
+.detail-meta strong{
+    display:block;
+    margin-top:3px;
+    color:#222222;
+    font-size:13px;
+}
+.detail-popup-btn{
+    flex:0 0 auto;
+    padding:8px 13px;
+    border:0;
+    border-radius:999px;
+    background:#222222;
+    color:#ffffff;
+    font:inherit;
+    font-size:13px;
+    cursor:pointer;
+}
+.detail-popup-desc{
+    margin:18px 0 0;
+    color:#555555;
+    font-size:14px;
+    font-weight:300;
+    line-height:1.65;
+    word-break:keep-all;
+}
+.detail-thumb-grid{
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+    gap:12px;
+    margin:18px 0 0;
+    padding:0;
+    list-style:none;
+}
+.detail-thumb-card{
+    display:block;
+    width:100%;
+    padding:0;
+    border:0;
+    background:transparent;
+    color:#555555;
+    font:inherit;
+    font-size:12px;
+    text-align:left;
+    cursor:pointer;
+}
+.detail-thumb{
+    display:block;
+    aspect-ratio:3 / 4;
+    margin-bottom:7px;
+    overflow:hidden;
+    border-radius:7px;
+    background-color:#dddddd;
+}
+.detail-thumb img{
+    display:block;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:top center;
+}
+.detail-viewer{
+    display:none;
+}
+.detail-viewer.is-open{
+    display:block;
+}
+.detail-viewer-head{
+    position:sticky;
+    top:-22px;
+    z-index:2;
+    margin:-8px 0 14px;
+    padding:14px 0;
+    border-bottom:1px solid #eeeeee;
+    background:rgba(255,255,255,.96);
+}
+.detail-company{
+    margin:5px 0 0;
+    color:#888888;
+    font-size:13px;
+    font-weight:300;
+}
+.detail-long-img{
+    display:block;
+    width:min(430px, 100%);
+    height:auto;
+    margin:0 auto;
+    object-fit:contain;
+}
+/* 전시·행사, 편집·인쇄 제작물 */
 #event > ul > li,
 #print > ul > li{
     position:relative;
@@ -259,8 +438,6 @@ h2{
     background-position:center;
     background-repeat:no-repeat;
 }
-
-#webDesign li > a,
 #event li > a,
 #print li > a{
     position:absolute;
@@ -270,8 +447,6 @@ h2{
     align-items:center;
     background:#000000CC;
 }
-
-#webDesign li:hover > a,
 #event li:hover > a,
 #print li:hover > a{
     display:flex;
@@ -281,10 +456,10 @@ h2{
 }
 .ekmf{
     background-image: url(../img/2025_NewYearParty_insta_01.png);
-}  
+}
 .dairy-ipad{
     background-image: url('../img/dairy-ipad.jpg');
-}  
+}
 .mts{
     background-image: url('../img/mts.jpg');
 }
@@ -306,59 +481,65 @@ h2{
     margin: 10px 0;
 }
 @media(min-width:700px){
-   #story{
-    display:flex;
-    gap:3%;
-    align-items:flex-start;
-}
-
-.myphoto{
-    flex:0 0 40%;
-    width:auto;
-    display:block;
-    float:none;
-}
-
-.text-box{
-    flex:1;
-    min-width:0;
-    width:auto;
-    float:none;
-    margin-left:0;
-}
+    #story{
+        display:flex;
+        gap:3%;
+        align-items:flex-start;
+    }
+    .myphoto{
+        flex:0 0 40%;
+        width:auto;
+        display:block;
+        float:none;
+    }
+    .text-box{
+        flex:1;
+        min-width:0;
+        width:auto;
+        float:none;
+        margin-left:0;
+    }
     #info{
-    display:flex;
-    flex-wrap:wrap;
-    gap:32px 48px;
-    align-items:stretch;
-}
-
-.skill, .career{
-    width:auto;
-    float:none;
-    margin:40px 0 0;
-}
-
-.skill{
-    flex:1 1 280px;
-    max-width:420px;
-}
-
-.career{
-    flex:1 1 320px;
-    max-width:500px;
-}
-
-.hobby{
-    flex:1 1 100%;
-    clear:none;
-    margin:0 0 50px;
+        display:flex;
+        flex-wrap:wrap;
+        gap:32px 48px;
+        align-items:stretch;
+    }
+    .skill, .career{
+        width:auto;
+        float:none;
+        margin:40px 0 0;
+    }
+    .skill{
+        flex:1 1 280px;
+        max-width:420px;
+    }
+    .career{
+        flex:1 1 320px;
+        max-width:500px;
+    }
+    .hobby{
+        flex:1 1 100%;
+        clear:none;
+        margin:0 0 50px;
     }
     .hobby-grid{
-    grid-template-columns:repeat(2, 1fr);
-}
+        grid-template-columns:repeat(2, 1fr);
+    }
     .hobby > div{
         margin-top: 30px;
+    }
+    .web-design-cards{
+        grid-template-columns:repeat(3, 1fr);
+    }
+    .web-design-cards > li:last-child{
+        grid-column:auto;
+    }
+    .web-design-cards > li:last-child .web-design-thumb{
+        aspect-ratio:1 / 1;
+    }
+    .detail-thumb-grid{
+        grid-template-columns:repeat(3, 1fr);
     }
     .web_works > li{
         height: 72vw;
@@ -366,74 +547,69 @@ h2{
 }
 @media(min-width:884px){
     .myphoto{
-    flex:0 0 30%;
-    width:auto;
-    float:none;
-}
+        flex:0 0 30%;
+        width:auto;
+        float:none;
+    }
     .text-box{
-    flex:1;
-    width:auto;
-    float:none;
-    margin-left:0;
-}
+        flex:1;
+        width:auto;
+        float:none;
+        margin-left:0;
+    }
     .text-box p{
         margin-top: 10px;
     }
     #story{
-    display:flex;
-    gap:3%;
-    align-items:flex-start;
-}
+        display:flex;
+        gap:3%;
+        align-items:flex-start;
+    }
     #info{
         clear: both;
     }
     .career{
         margin-left: 0%;
     }
-    
     .explanation > h2{
         margin-top: 50px;
     }
 }
 @media(min-width:1200px){
     .myphoto{
-    flex-basis:25%;
-}
+        flex-basis:25%;
+    }
     .text-box{
-    flex:1;
-    width:auto;
-}
+        flex:1;
+        width:auto;
+    }
     .text-box p{
         margin-top: 30px;
     }
     #info{
-    display:flex;
-    flex-wrap:nowrap;
-    gap:60px;
-    align-items:stretch;
-}
-
-.skill, .career, .hobby{
-    min-width:0;
-    width:auto;
-    float:none;
-    margin:40px 0 50px;
-}
-
-.skill{
-    flex:0 1 420px;
-    max-width:420px;
-}
-
-.career{
-    flex:1 1 0;
-    max-width:500px;
-}
-
-.hobby{
-    flex:1 1 0;
-    max-width:none;
-}
+        display:flex;
+        flex-wrap:nowrap;
+        gap:60px;
+        align-items:stretch;
+    }
+    .skill, .career, .hobby{
+        min-width:0;
+        width:auto;
+        float:none;
+        margin:40px 0 50px;
+    }
+    .skill{
+        flex:0 1 420px;
+        max-width:420px;
+    }
+    .career{
+        flex:1 1 0;
+        max-width:500px;
+    }
+    .hobby{
+        flex:1 1 0;
+        max-width:none;
+    }
     #info > .career{margin-top:40px}
     .photo-hobby{
         height: 220px;
@@ -444,7 +620,6 @@ h2{
     .mat{
         margin-top: 36px;
     }
-    
     #pick{
         position: relative;
     }
@@ -465,9 +640,10 @@ h2{
         width: 40%;
         position: absolute;
         top: 20px;
-        right: 65px
+        right: 65px;
     }
-}@media(min-width:1400px){
+}
+@media(min-width:1400px){
     .mat{
         margin-top: 50px;
     }
@@ -493,7 +669,7 @@ h2{
     }
     #pick > .photo{
         width: 33%;
-        right: 130px
+        right: 130px;
     }
     .title-cover{
         text-align: center;
@@ -526,7 +702,7 @@ h2{
     }
 }
 @media(min-width:2500px){
-    .explanation >h2{
+    .explanation > h2{
         margin-top: 175px;
     }
 }
