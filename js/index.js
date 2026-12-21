@@ -88,8 +88,8 @@ $(document).ready(function() {
             }
           });
 
-//graphic swiper demos
-        var swiper = new Swiper(".graphicSwiper", {
+//works swiper demos
+        var swiper = new Swiper(".worksSwiper", {
           slidesPerView: 1,
           spaceBetween: 10,
           freeMode: true,
