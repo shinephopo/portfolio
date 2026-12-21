@@ -212,7 +212,7 @@ h2{
     background-color: #f0f0f0;
     padding-top: 3vh;
 }
-#web > p, #graphic > p{
+#webDesign > p, #event > p, #print > p,  #web > p{
     margin: 10px 0 30px;
 }
 .web_works > li{
@@ -246,19 +246,19 @@ h2{
     margin-bottom: 15px;
 }
 
-#graphic > ul > li{
+#webDesign > ul > li, #event > ul > li, #print > ul > li{
     width: 80vw; height: 80vw;
     background-size: cover;
     border-radius: 5px;
 }
-#graphic  li > a{
+#webDesign  li > a, #event  li > a, #print  li > a {
     display: none;
     justify-content: center;
     align-items: center;
     width: 100%; height: 100%;
     background: #000000CC;
 }
-#graphic  li:hover > a{
+#webDesign  li:hover > a, #event  li:hover > a, #print  li:hover > a{
     display: flex;
     border-radius: 5px;
 }
