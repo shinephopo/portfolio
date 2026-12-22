@@ -1,741 +1,199 @@
-.banner{
-    width: 100%;
-    height: 500px;
-    background-color: var(--text-color);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-sizing: border-box;
-    padding: 0 20px;
-}
-.banner > p{
-    text-align: center;
-    word-break: keep-all;
-    width: 80%;
-}
-#story, .skill, .career, .hobby{
-    margin-bottom: 50px;
-}
-/* 배너의 타이핑효과 애니메이션 */
-@keyframes cursor{
-    50%{border-color: transparent;}
-}
-.text{
-    vertical-align: middle;
-    text-align: center;
-    color: var(--text-point);
-    font-size: 22px;
-    visibility: visible;
-}
-.cursor{
-    border-right: 0.05em solid var(--text-point);
-    animation: cursor 0.2s ease infinite;
-    vertical-align: middle;
-}
-.photo{
-    width: 100%;
-    display: block;
-    overflow: hidden;
-}
-img{
-    object-fit: cover;
-    width: 100%; height: 100%;
-}
-.photo+h1{margin-top: 20px;}
-.fade-in {
-    opacity: 0;
-    transition: opacity 1s ease-in;
-}
-.fade-in.appear {
-    opacity: 1;
-}
-.title{
-    font-size: 32px;
-    font-weight: 600;
-    margin-top: 65px;
-    display: inline;
-}
-h1~p{
-    font-weight: 300;
-}
-.second-p{
-    margin-top: 20px;
-}
-.text-box p{
-    word-break: keep-all;
-}
-/* skill */
-.can{
-    background-color: var(--text-color);
-}
-dl > dt{
-    margin: 20px 0 20px;
-    font-size: 20px;
-    font-weight: 600;
-}
-dl > dd{
-    font-size: 14px;
-    line-height: 16px;
-    margin-top: 15px;
-    display: flex;
-    justify-content: space-between;
-}
-dl > dd > span{
-    display: inline-block;
-    width: 16px; height: 16px;
-    border-radius: 50%;
-    background-color: #b9b9b9;
-}
-/* career */
-.history{
-    position:relative;
-    border-left:none;
-    margin-top:58px;
-    padding-left:24px;
-}
-.history::before{
-  content:"";
-  position:absolute;
-  left:0;
-  top:-34px;
-  transform:translateX(-50%);
-  width:0;
-  height:0;
-  border-left:6px solid transparent;
-  border-right:6px solid transparent;
-  border-bottom:10px solid #3f3e3e;
-}
-.history::after{
-  content:"";
-  position:absolute;
-  left:0;
-  top:-24px;
-  bottom:0;
-  width:2px;
-  background:#3f3e3e;
-  transform:translateX(-50%);
-}
-.history > li,
-.history > li:first-child{
-  list-style:none;
-  position:relative;
-  left:0;
-  top:0;
-  font-size:18px;
-  font-weight:600;
-  color:var(--text-color);
-}
-.history > li::before{
-  content:"";
-  position:absolute;
-  left:-24px;
-  top:7px;
-  width:8px;
-  height:8px;
-  border-radius:50%;
-  background:#3f3e3e;
-  transform:translateX(-50%);
-}
-.history > li > span{
-  display:block;
-  font-size:14px;
-  font-weight:300;
-  color:var(--sub-text);
-  margin-bottom:25px;
-}
-/* hobby */
-h2{
-    font-size: 18px; margin-bottom: 15px;
-}
-.hobby-grid{
-    display:grid;
-    grid-template-columns:1fr;
-    gap:16px;
-    margin-top:30px;
-}
-.hobby-box{
-    min-width:0;
-}
-.hobby-photo{
-    aspect-ratio:4 / 3;
-    overflow:hidden;
-    border-radius:8px;
-    background-color:#f0f0f0;
-}
-.hobby-photo img{
-    width:100%;
-    height:100%;
-    object-fit:cover;
-    display:block;
-}
-.hobby-box h2{
-    margin:12px 0 6px;
-    font-size:17px;
-}
-.hobby-box p{
-    font-size:14px;
-    font-weight:300;
-    line-height:1.55;
-    word-break:keep-all;
-}
-.photo-hobby > a{
-    display: none;
-    width: 100%; height: 100%;
-    text-align: center;
-    font-weight: 600;
-    font-size: 25px;
-    align-items: center;
-    justify-content: center;
-    background-color: #ff0000c5;
-    transition: 0.5s;
-}
-.photo-hobby:hover > a{
-    display: flex;
-    background-color: #181818c5;
-}
-/* works */
-#works{
-    background-color: #f0f0f0;
-    padding-top: 3vh;
-}
-#webDesign > p, #event > p, #print > p, #web > p{
-    margin: 10px 0 30px;
-}
-.web_works > li{
-    border-radius: 10px;
-    overflow: hidden;
-    width: 80vw; height: 160vw;
-    display: flex;
-    flex-direction: column;
-}
-.web_photo, .explanation{
-    display: block;
-    width: 100%; height: 100%;
-    text-align: center;
-    background-color: #fff;
-}
-.explanation > h2{
-    margin-top: 35px;
-    font-size: 24px;
-    font-weight: 500;
-}
-.explanation > h2::after{
-    content: ' ';
-    display: block;
-    width: 1px;
-    height: 20px;
-    background-color: var(--text-color);
-    margin: 15px auto 0;
-}
-.explanation > p{
-    font-weight: 300;
-    margin-bottom: 15px;
-}
-/* works 공통 카드와 모바일 스와이프 */
-.worksSwiper{
-    padding-bottom:54px;
-    margin-bottom:34px;
-}
-.works-cards{
-    margin:30px 0 0;
-    padding:0;
-    list-style:none;
-}
-.worksSwiper .swiper-slide{
-    height:auto;
-}
-.web-design-card{
-    display:block;
-    width:100%;
-    padding:0;
-    border:0;
-    background:transparent;
-    color:inherit;
-    font:inherit;
-    text-align:left;
-    cursor:pointer;
-}
-.web-design-thumb{
-    display:block;
-    aspect-ratio:1 / 1;
-    overflow:hidden;
-    border-radius:5px;
-    background-color:#dddddd;
-}
-.web-design-thumb img{
-    display:block;
-    width:100%;
-    height:100%;
-    object-fit:cover;
-    object-position:top center;
-}
-.web-design-label{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    gap:10px;
-    padding:10px 2px 0;
-    font-size:14px;
-}
-.web-design-label strong{
-    font-weight:600;
-}
-.web-design-label small{
-    color:#888888;
-    font-size:11px;
-    white-space:nowrap;
-}
-.works-swipe-hint{
-    position:absolute;
-    left:0;
-    right:0;
-    bottom:25px;
-    margin:0;
-    text-align:center;
-    color:#888888;
-    font-size:12px;
-    font-weight:300;
-}
-.worksSwiper .swiper-pagination{
-    bottom:5px;
-}
-.worksSwiper .swiper-pagination-bullet-active{
-    background:#222222;
-}
-/* 상세페이지 팝업 */
-body.detail-popup-open,
-body.works-popup-open{
-    overflow:hidden;
-}
-.detail-popup,
-.works-popup{
-    display:none;
-    position:fixed;
-    inset:0;
-    z-index:9999;
-    padding:18px;
-    background:rgba(0,0,0,.72);
-    box-sizing:border-box;
-}
-.detail-popup.is-open,
-.works-popup.is-open{
-    display:block;
-}
-.detail-popup-panel,
-.works-popup-panel{
-    width:100%;
-    max-width:1100px;
-    height:100%;
-    margin:0 auto;
-    padding:22px;
-    overflow-y:auto;
-    border-radius:16px;
-    background:#ffffff;
-    box-sizing:border-box;
-}
-.detail-popup-head,
-.detail-viewer-head,
-.works-popup-head,
-.works-viewer-head{
-    display:flex;
-    justify-content:space-between;
-    align-items:flex-start;
-    gap:16px;
-}
-.detail-popup-head h2,
-.detail-viewer-head h2,
-.works-popup-head h2,
-.works-viewer-head h2{
-    margin:0;
-    font-size:25px;
-    line-height:1.2;
-}
-.detail-meta,
-.works-meta{
-    display:flex;
-    flex-wrap:wrap;
-    gap:14px 22px;
-    margin-top:14px;
-    color:#666666;
-    font-size:12px;
-}
-.detail-meta strong,
-.works-meta strong{
-    display:block;
-    margin-top:3px;
-    color:#222222;
-    font-size:13px;
-}
-.detail-popup-btn,
-.works-popup-btn{
-    flex:0 0 auto;
-    padding:8px 13px;
-    border:0;
-    border-radius:999px;
-    background:#222222;
-    color:#ffffff;
-    font:inherit;
-    font-size:13px;
-    cursor:pointer;
-}
-.detail-popup-desc,
-.works-popup-desc{
-    margin:18px 0 0;
-    color:#555555;
-    font-size:14px;
-    font-weight:300;
-    line-height:1.65;
-    word-break:keep-all;
-}
-.detail-thumb-grid,
-.works-thumb-grid{
-    display:grid;
-    grid-template-columns:repeat(2, 1fr);
-    gap:12px;
-    margin:18px 0 0;
-    padding:0;
-    list-style:none;
-}
-.detail-thumb-card,
-.works-thumb-card{
-    display:block;
-    width:100%;
-    padding:0;
-    border:0;
-    background:transparent;
-    color:#555555;
-    font:inherit;
-    font-size:12px;
-    text-align:left;
-    cursor:pointer;
-}
-.detail-thumb,
-.works-thumb{
-    display:block;
-    aspect-ratio:3 / 4;
-    margin-bottom:7px;
-    overflow:hidden;
-    border-radius:7px;
-    background-color:#dddddd;
-}
-.detail-thumb img,
-.works-thumb img{
-    display:block;
-    width:100%;
-    height:100%;
-    object-fit:cover;
-    object-position:top center;
-}
-.detail-viewer,
-.works-viewer{
-    display:none;
-}
-.detail-viewer.is-open,
-.works-viewer.is-open{
-    display:block;
-}
-.detail-viewer-head,
-.works-viewer-head{
-    position:sticky;
-    top:-22px;
-    z-index:2;
-    margin:-8px 0 14px;
-    padding:14px 0;
-    border-bottom:1px solid #eeeeee;
-    background:rgba(255,255,255,.96);
-}
-.detail-company,
-.works-viewer-sub{
-    margin:5px 0 0;
-    color:#888888;
-    font-size:13px;
-    font-weight:300;
-}
-.detail-long-img{
-    display:block;
-    width:min(430px, 100%);
-    height:auto;
-    margin:0 auto;
-    object-fit:contain;
-}
-/* 작업물 팝업 추가 요소 */
-.works-popup-hero{
-    display:none;
-    aspect-ratio:16 / 9;
-    margin-top:18px;
-    overflow:hidden;
-    border-radius:10px;
-    background-color:#dddddd;
-}
-.works-popup-hero.is-visible{
-    display:block;
-}
-.works-popup-hero img{
-    display:block;
-    width:100%;
-    height:100%;
-    object-fit:cover;
-}
-.works-item-title{
-    display:block;
-    margin-top:7px;
-}
-.works-pdf-btn{
-    display:inline-block;
-    margin-top:9px;
-    padding:7px 11px;
-    border:1px solid #222222;
-    border-radius:999px;
-    color:#222222;
-    font-size:12px;
-    text-decoration:none;
-}
-.works-large-img{
-    display:block;
-    width:min(760px, 100%);
-    height:auto;
-    margin:0 auto;
-    object-fit:contain;
-}
-/* contact */
-#pick p{
-    font-size: 18px;
-    margin: 10px 0 30px;
-}
-#pick span{
-    font-size: 25px;
-    font-weight: 600;
-}
-#pick a{
-    border: 1px solid #3f3e3e;
-    border-radius: 20px;
-    width: 100%; height: 35px;
-    text-align: center; line-height: 32px;
-    display: block;
-    margin: 10px 0;
-}
-@media(min-width:700px){
-    #story{
-        display:flex;
-        gap:3%;
-        align-items:flex-start;
-    }
-    .myphoto{
-        flex:0 0 40%;
-        width:auto;
-        display:block;
-        float:none;
-    }
-    .text-box{
-        flex:1;
-        min-width:0;
-        width:auto;
-        float:none;
-        margin-left:0;
-    }
-    #info{
-        display:flex;
-        flex-wrap:wrap;
-        gap:32px 48px;
-        align-items:stretch;
-    }
-    .skill, .career{
-        width:auto;
-        float:none;
-        margin:40px 0 0;
-    }
-    .skill{
-        flex:1 1 280px;
-        max-width:420px;
-    }
-    .career{
-        flex:1 1 320px;
-        max-width:500px;
-    }
-    .hobby{
-        flex:1 1 100%;
-        clear:none;
-        margin:0 0 50px;
-    }
-    .hobby-grid{
-        grid-template-columns:repeat(2, 1fr);
-    }
-    .hobby > div{
-        margin-top: 30px;
-    }
-    .detail-thumb-grid,
-    .works-thumb-grid{
-        grid-template-columns:repeat(3, 1fr);
-    }
-    .web_works > li{
-        height: 72vw;
+// progress bar
+window.addEventListener('scroll', function () {
+    var winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+    var height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    var scrolled = (winScroll / height) * 100;
+
+    document.querySelector('#indicator').style.width = scrolled + '%';
+});
+
+// 메뉴바 클릭 이벤트
+$('#gnb').on('click', function () {
+    $('#gnb').css('display', 'none');
+    $('#sidebar').css('right', '0');
+    $('#menu-cancel').css('display', 'block');
+});
+
+$('#menu-cancel').on('click', function () {
+    $('#menu-cancel').css('display', 'none');
+    $('#sidebar').css('right', '-250px');
+    $('#gnb').css('display', 'block');
+});
+
+// 타이핑 효과, 한글자씩 등장
+const content = "웹디자인부터 HTML/CSS, 인쇄 제작까지 한 흐름으로 맡는 6년차 디자이너";
+const text = document.querySelector(".text");
+let index = 0;
+
+function typing() {
+    text.textContent += content[index++];
+
+    if (index > content.length) {
+        text.textContent = "";
+        index = 0;
     }
 }
-@media(min-width:884px){
-    .myphoto{
-        flex:0 0 30%;
-        width:auto;
-        float:none;
+
+// 타이핑 속도
+setInterval(typing, 200);
+
+// fade 효과
+$(document).ready(function () {
+    $(window).scroll(function () {
+        $('.fade-effect').each(function () {
+            var bottom_of_object = $(this).offset().top + $(this).outerHeight();
+            var bottom_of_window = $(window).scrollTop() + $(window).height();
+
+            if (bottom_of_window > bottom_of_object / 2) {
+                $(this).animate({'opacity': '1'}, 2000);
+            }
+        });
+    });
+});
+
+// Web swiper
+var webSwiper = new Swiper(".mySwiper", {
+    slidesPerView: 1,
+    spaceBetween: 10,
+    freeMode: true,
+    cssMode: true,
+    navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+    },
+    pagination: {
+        el: ".mySwiper .swiper-pagination",
+        clickable: true,
+    },
+    breakpoints: {
+        550: {
+            slidesPerView: 2,
+            spaceBetween: 10
+        },
+        1100: {
+            slidesPerView: 2,
+            spaceBetween: 10
+        }
     }
-    .text-box{
-        flex:1;
-        width:auto;
-        float:none;
-        margin-left:0;
+});
+
+// Web, 전시·행사, 편집·인쇄 제작물 swiper
+document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
+    var pcSlides = Number(swiperElement.dataset.pcSlides || 3);
+    new Swiper(swiperElement, {
+        slidesPerView: 1.18,
+        spaceBetween: 14,
+        pagination: {
+            el: swiperElement.querySelector(".swiper-pagination"),
+            clickable: true,
+        },
+        breakpoints: {
+            700: {
+                slidesPerView: 2.2,
+                spaceBetween: 14
+            },
+            884: {
+                slidesPerView: 3,
+                spaceBetween: 14
+            },
+            1200: {
+                slidesPerView: pcSlides,
+                spaceBetween: 16,
+                allowTouchMove: false
+            }
+        }
+    });
+});
+
+// 대배너·카드뉴스·전시·행사·편집·인쇄 제작물 팝업
+(function () {
+    var projects = {
+        banner: {title:'대배너·프로모션', role:'프로모션 디자인', desc:'기획전과 프로모션 목적에 맞춰 제작한 대배너입니다.', items:[
+            {title:'대배너 01', sub:'프로모션 배너', img:'img/web_banner_01.jpg'},
+            {title:'대배너 02', sub:'프로모션 배너', img:'img/web_banner_02.jpg'},
+            {title:'대배너 03', sub:'프로모션 배너', img:'img/web_banner_03.jpg'},
+            {title:'대배너 04', sub:'프로모션 배너', img:'img/web_banner_04.jpg'}]},
+        cardnews: {title:'카드뉴스', role:'SNS 콘텐츠 디자인', desc:'제품 정보와 행사 소식을 SNS에서 쉽게 읽히도록 구성한 카드뉴스입니다.', items:[
+            {title:'카드뉴스 01', sub:'SNS 콘텐츠', img:'img/web_cardnews_01.jpg'},
+            {title:'카드뉴스 02', sub:'SNS 콘텐츠', img:'img/web_cardnews_02.jpg'},
+            {title:'카드뉴스 03', sub:'SNS 콘텐츠', img:'img/web_cardnews_03.jpg'},
+            {title:'카드뉴스 04', sub:'SNS 콘텐츠', img:'img/web_cardnews_04.jpg'}]},
+        deity: {title:'Deity 세미나', role:'행사 제작물 디자인', desc:'온라인 홍보부터 현장 안내물까지 이어지는 세미나 제작물입니다.', items:[
+            {title:'카드뉴스', sub:'온라인 홍보', img:'img/event_deity_cardnews.jpg'},
+            {title:'포스터', sub:'행사 홍보', img:'img/event_deity_poster.jpg'},
+            {title:'X배너', sub:'현장 안내', img:'img/event_deity_xbanner.jpg'},
+            {title:'세로 현수막', sub:'현장 안내', img:'img/event_deity_banner.jpg'},
+            {title:'추첨권', sub:'행사 운영', img:'img/event_deity_lottery.jpg'}]},
+        koba: {title:'KOBA', role:'전시 제작물 디자인', desc:'부스 운영과 방문객 안내를 위한 전시 제작물입니다.', items:[
+            {title:'명패', sub:'부스 안내', img:'img/event_koba_nameplate.jpg'},
+            {title:'랙판넬', sub:'제품 전시', img:'img/event_koba_rackpanel.jpg'},
+            {title:'티셔츠', sub:'행사 굿즈', img:'img/event_koba_tshirt.jpg'},
+            {title:'할인쿠폰', sub:'프로모션', img:'img/event_koba_coupon.jpg'},
+            {title:'X배너', sub:'현장 안내', img:'img/event_koba_xbanner.jpg'}]},
+        fair: {title:'박람회', role:'현장 제작물 디자인', desc:'제품 전시와 카테고리 안내를 위한 현장 제작물입니다.', items:[
+            {title:'X배너', sub:'현장 안내', img:'img/event_fair_xbanner.jpg'},
+            {title:'제품 카테고리판', sub:'제품 안내', img:'img/event_fair_category.jpg'},
+            {title:'컵', sub:'행사 굿즈', img:'img/event_fair_cup.jpg'}]},
+        ekmf: {title:'EKMF 신년파티', role:'행사 디자인', desc:'행사 분위기에 맞춰 제작한 신년파티 디자인입니다.', items:[
+            {title:'EKMF 신년파티', sub:'행사 디자인', img:'img/2025_NewYearParty_insta_01.png'}]},
+        magazine: {title:'잡지', role:'담당 지면 편집 디자인', desc:'기존 지면의 톤과 가이드를 유지하며 담당 지면을 제작했습니다.', items:[
+            {title:'잡지 지면 01', sub:'담당 지면', img:'img/print_magazine_01.jpg'},
+            {title:'잡지 지면 02', sub:'담당 지면', img:'img/print_magazine_02.jpg'},
+            {title:'잡지 지면 03', sub:'담당 지면', img:'img/print_magazine_03.jpg'},
+            {title:'잡지 지면 04', sub:'담당 지면', img:'img/print_magazine_04.jpg'},
+            {title:'잡지 지면 05', sub:'담당 지면', img:'img/print_magazine_05.jpg'},
+            {title:'잡지 지면 06', sub:'담당 지면', img:'img/print_magazine_06.jpg'}]},
+        catalog: {title:'카탈로그', role:'번역 레이아웃 · 신제품 페이지 제작', desc:'해외 카탈로그의 디자인 가이드를 유지하며 번역 레이아웃을 조정하고, 신제품 페이지를 같은 디자인으로 추가 제작했습니다.', hero:true, items:[
+            {title:'Waves 카탈로그', sub:'카탈로그 표지', img:'img/print_catalog_waves_cover.jpg', pdf:'pdf/catalog_waves.pdf'},
+            {title:'BirdDog 카탈로그', sub:'카탈로그 표지', img:'img/print_catalog_birddog_cover.jpg', pdf:'pdf/catalog_birddog.pdf'},
+            {title:'Acousticline 카탈로그', sub:'카탈로그 표지', img:'img/print_catalog_acousticline_cover.jpg', pdf:'pdf/catalog_acousticline.pdf'}]},
+        goods: {title:'굿즈 제작', role:'굿즈 디자인 · 제작', desc:'캐릭터와 실사용 굿즈를 인쇄·제작 사양에 맞춰 완성했습니다.', items:[
+            {title:'띠부씰', sub:'스티커 굿즈', img:'img/print_goods_sticker.jpg'},
+            {title:'머그컵', sub:'실사용 굿즈', img:'img/print_goods_mug.jpg'}]}
+    };
+    var popup=document.getElementById('worksPopup');
+    var panel=document.getElementById('worksPopupPanel');
+    var listView=document.getElementById('worksListView');
+    var viewer=document.getElementById('worksViewer');
+    var grid=document.getElementById('worksThumbGrid');
+    function showList(){viewer.classList.remove('is-open');listView.style.display='block';panel.scrollTop=0;}
+    function closePopup(){popup.classList.remove('is-open');popup.setAttribute('aria-hidden','true');document.body.classList.remove('works-popup-open');}
+    function openViewer(item){
+        document.getElementById('worksViewerTitle').textContent=item.title;
+        document.getElementById('worksViewerSub').textContent=item.sub;
+        var img=document.getElementById('worksLargeImg');
+        img.src=item.img; img.alt=item.title+' 전체 이미지';
+        listView.style.display='none'; viewer.classList.add('is-open'); panel.scrollTop=0;
     }
-    .text-box p{
-        margin-top: 10px;
+    function openPopup(project){
+        document.getElementById('worksPopupTitle').textContent=project.title;
+        document.getElementById('worksPopupRole').textContent=project.role;
+        document.getElementById('worksPopupDesc').textContent=project.desc;
+        document.getElementById('worksPopupHero').classList.toggle('is-visible', !!project.hero);
+        grid.innerHTML='';
+        project.items.forEach(function(item){
+            var li=document.createElement('li');
+            var button=document.createElement('button');
+            button.type='button'; button.className='works-thumb-card';
+            button.innerHTML='<span class="works-thumb"><img src="'+item.img+'" alt="'+item.title+' 썸네일"></span><span class="works-item-title">'+item.title+'</span>';
+            button.addEventListener('click',function(){openViewer(item);});
+            li.appendChild(button);
+            if(item.pdf){
+                var link=document.createElement('a');
+                link.className='works-pdf-btn'; link.href=item.pdf; link.target='_blank'; link.rel='noopener'; link.textContent='PDF 보기';
+                li.appendChild(link);
+            }
+            grid.appendChild(li);
+        });
+        showList();
+        popup.classList.add('is-open'); popup.setAttribute('aria-hidden','false');
+        document.body.classList.add('works-popup-open');
     }
-    #story{
-        display:flex;
-        gap:3%;
-        align-items:flex-start;
-    }
-    #info{
-        clear: both;
-    }
-    .career{
-        margin-left: 0%;
-    }
-    .explanation > h2{
-        margin-top: 50px;
-    }
-}
-@media(min-width:1200px){
-    .worksSwiper{
-        padding-bottom:10px;
-    }
-    .works-swipe-hint,
-    .worksSwiper .swiper-pagination{
-        display:none;
-    }
-    .myphoto{
-        flex-basis:25%;
-    }
-    .text-box{
-        flex:1;
-        width:auto;
-    }
-    .text-box p{
-        margin-top: 30px;
-    }
-    #info{
-        display:flex;
-        flex-wrap:nowrap;
-        gap:60px;
-        align-items:stretch;
-    }
-    .skill, .career, .hobby{
-        min-width:0;
-        width:auto;
-        float:none;
-        margin:40px 0 50px;
-    }
-    .skill{
-        flex:0 1 420px;
-        max-width:420px;
-    }
-    .career{
-        flex:1 1 0;
-        max-width:500px;
-    }
-    .hobby{
-        flex:1 1 0;
-        max-width:none;
-    }
-    #info > .career{margin-top:40px}
-    .photo-hobby{
-        height: 220px;
-    }
-    .explanation > h2{
-        margin-top: 100px;
-    }
-    .mat{
-        margin-top: 36px;
-    }
-    #pick{
-        position: relative;
-    }
-    #pick > .title{
-        position: relative;
-        top: 15px;
-    }
-    #pick > p{
-        position: relative;
-        top: 26px;
-        margin-bottom: 145px;
-    }
-    .cont-btn{
-        width: 30%;
-        margin-top: 30px;
-    }
-    #pick > .photo{
-        width: 40%;
-        position: absolute;
-        top: 20px;
-        right: 65px;
-    }
-}
-@media(min-width:1400px){
-    .mat{
-        margin-top: 50px;
-    }
-    .myphoto{
-        width: 15%;
-    }
-    .text-box{
-        width: 77%;
-    }
-    .text-box p{
-        margin-top: 20px;
-    }
-    .web_works > li{
-        height: 22vw;
-        flex-direction: row;
-    }
-    #pick > .title{
-        top: 90px;
-    }
-    #pick > p{
-        top: 110px;
-        margin-bottom: 250px;
-    }
-    #pick > .photo{
-        width: 33%;
-        right: 130px;
-    }
-    .title-cover{
-        text-align: center;
-        margin-bottom: 20px;
-    }
-}
-@media(min-width:2000px){
-    .myphoto{
-        width: 20%;
-    }
-    .text-box{
-        width: 73%;
-    }
-    .text-box p{
-        font-size: 22px;
-        margin-top: 50px;
-    }
-    dl > dt, .history > li{
-        font-size: 25px;
-    }
-    dl > dd, .history > li span{
-        font-size: 22px;
-        line-height: 32px;
-    }
-    .photo-hobby{
-        height: 320px;
-    }
-    .web_works > li{
-        width: 20vw;
-    }
-}
-@media(min-width:2500px){
-    .explanation > h2{
-        margin-top: 175px;
-    }
-}
+    document.querySelectorAll('[data-project]').forEach(function(card){
+        card.addEventListener('click',function(){openPopup(projects[card.dataset.project]);});
+    });
+    document.getElementById('closeWorksPopup').addEventListener('click',closePopup);
+    document.getElementById('backWorksList').addEventListener('click',showList);
+    popup.addEventListener('click',function(event){if(event.target===popup)closePopup();});
+    document.addEventListener('keydown',function(event){if(event.key==='Escape'&&popup.classList.contains('is-open'))closePopup();});
+})();
