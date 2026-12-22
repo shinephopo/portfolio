@@ -231,20 +231,18 @@ h2{
     font-weight: 300;
     margin-bottom: 15px;
 }
-/* webDesign */
-.web-design-cards{
-    display:grid;
-    grid-template-columns:repeat(2, 1fr);
-    gap:14px;
-    margin:30px 0 50px;
+/* works 공통 카드와 모바일 스와이프 */
+.worksSwiper{
+    padding-bottom:54px;
+    margin-bottom:34px;
+}
+.works-cards{
+    margin:30px 0 0;
     padding:0;
     list-style:none;
 }
-.web-design-cards > li:last-child{
-    grid-column:span 2;
-}
-.web-design-cards > li:last-child .web-design-thumb{
-    aspect-ratio:2 / 1;
+.worksSwiper .swiper-slide{
+    height:auto;
 }
 .web-design-card{
     display:block;
@@ -255,8 +253,6 @@ h2{
     color:inherit;
     font:inherit;
     text-align:left;
-}
-button.web-design-card{
     cursor:pointer;
 }
 .web-design-thumb{
@@ -289,11 +285,30 @@ button.web-design-card{
     font-size:11px;
     white-space:nowrap;
 }
+.works-swipe-hint{
+    position:absolute;
+    left:0;
+    right:0;
+    bottom:25px;
+    margin:0;
+    text-align:center;
+    color:#888888;
+    font-size:12px;
+    font-weight:300;
+}
+.worksSwiper .swiper-pagination{
+    bottom:5px;
+}
+.worksSwiper .swiper-pagination-bullet-active{
+    background:#222222;
+}
 /* 상세페이지 팝업 */
-body.detail-popup-open{
+body.detail-popup-open,
+body.works-popup-open{
     overflow:hidden;
 }
-.detail-popup{
+.detail-popup,
+.works-popup{
     display:none;
     position:fixed;
     inset:0;
@@ -302,10 +317,12 @@ body.detail-popup-open{
     background:rgba(0,0,0,.72);
     box-sizing:border-box;
 }
-.detail-popup.is-open{
+.detail-popup.is-open,
+.works-popup.is-open{
     display:block;
 }
-.detail-popup-panel{
+.detail-popup-panel,
+.works-popup-panel{
     width:100%;
     max-width:1100px;
     height:100%;
@@ -317,19 +334,24 @@ body.detail-popup-open{
     box-sizing:border-box;
 }
 .detail-popup-head,
-.detail-viewer-head{
+.detail-viewer-head,
+.works-popup-head,
+.works-viewer-head{
     display:flex;
     justify-content:space-between;
     align-items:flex-start;
     gap:16px;
 }
 .detail-popup-head h2,
-.detail-viewer-head h2{
+.detail-viewer-head h2,
+.works-popup-head h2,
+.works-viewer-head h2{
     margin:0;
     font-size:25px;
     line-height:1.2;
 }
-.detail-meta{
+.detail-meta,
+.works-meta{
     display:flex;
     flex-wrap:wrap;
     gap:14px 22px;
@@ -337,13 +359,15 @@ body.detail-popup-open{
     color:#666666;
     font-size:12px;
 }
-.detail-meta strong{
+.detail-meta strong,
+.works-meta strong{
     display:block;
     margin-top:3px;
     color:#222222;
     font-size:13px;
 }
-.detail-popup-btn{
+.detail-popup-btn,
+.works-popup-btn{
     flex:0 0 auto;
     padding:8px 13px;
     border:0;
@@ -354,7 +378,8 @@ body.detail-popup-open{
     font-size:13px;
     cursor:pointer;
 }
-.detail-popup-desc{
+.detail-popup-desc,
+.works-popup-desc{
     margin:18px 0 0;
     color:#555555;
     font-size:14px;
@@ -362,7 +387,8 @@ body.detail-popup-open{
     line-height:1.65;
     word-break:keep-all;
 }
-.detail-thumb-grid{
+.detail-thumb-grid,
+.works-thumb-grid{
     display:grid;
     grid-template-columns:repeat(2, 1fr);
     gap:12px;
@@ -370,7 +396,8 @@ body.detail-popup-open{
     padding:0;
     list-style:none;
 }
-.detail-thumb-card{
+.detail-thumb-card,
+.works-thumb-card{
     display:block;
     width:100%;
     padding:0;
@@ -382,7 +409,8 @@ body.detail-popup-open{
     text-align:left;
     cursor:pointer;
 }
-.detail-thumb{
+.detail-thumb,
+.works-thumb{
     display:block;
     aspect-ratio:3 / 4;
     margin-bottom:7px;
@@ -390,20 +418,24 @@ body.detail-popup-open{
     border-radius:7px;
     background-color:#dddddd;
 }
-.detail-thumb img{
+.detail-thumb img,
+.works-thumb img{
     display:block;
     width:100%;
     height:100%;
     object-fit:cover;
     object-position:top center;
 }
-.detail-viewer{
+.detail-viewer,
+.works-viewer{
     display:none;
 }
-.detail-viewer.is-open{
+.detail-viewer.is-open,
+.works-viewer.is-open{
     display:block;
 }
-.detail-viewer-head{
+.detail-viewer-head,
+.works-viewer-head{
     position:sticky;
     top:-22px;
     z-index:2;
@@ -412,7 +444,8 @@ body.detail-popup-open{
     border-bottom:1px solid #eeeeee;
     background:rgba(255,255,255,.96);
 }
-.detail-company{
+.detail-company,
+.works-viewer-sub{
     margin:5px 0 0;
     color:#888888;
     font-size:13px;
@@ -425,43 +458,44 @@ body.detail-popup-open{
     margin:0 auto;
     object-fit:contain;
 }
-/* 전시·행사, 편집·인쇄 제작물 */
-#event > ul > li,
-#print > ul > li{
-    position:relative;
-    width:80vw;
-    height:auto;
-    aspect-ratio:1 / 1;
-    overflow:hidden;
-    border-radius:5px;
-    background-size:cover;
-    background-position:center;
-    background-repeat:no-repeat;
-}
-#event li > a,
-#print li > a{
-    position:absolute;
-    inset:0;
+/* 작업물 팝업 추가 요소 */
+.works-popup-hero{
     display:none;
-    justify-content:center;
-    align-items:center;
-    background:#000000CC;
+    aspect-ratio:16 / 9;
+    margin-top:18px;
+    overflow:hidden;
+    border-radius:10px;
+    background-color:#dddddd;
 }
-#event li:hover > a,
-#print li:hover > a{
-    display:flex;
+.works-popup-hero.is-visible{
+    display:block;
 }
-.cardnews{
-    background-image: url('../img/cardnews01.png');
+.works-popup-hero img{
+    display:block;
+    width:100%;
+    height:100%;
+    object-fit:cover;
 }
-.ekmf{
-    background-image: url(../img/2025_NewYearParty_insta_01.png);
+.works-item-title{
+    display:block;
+    margin-top:7px;
 }
-.dairy-ipad{
-    background-image: url('../img/dairy-ipad.jpg');
+.works-pdf-btn{
+    display:inline-block;
+    margin-top:9px;
+    padding:7px 11px;
+    border:1px solid #222222;
+    border-radius:999px;
+    color:#222222;
+    font-size:12px;
+    text-decoration:none;
 }
-.mts{
-    background-image: url('../img/mts.jpg');
+.works-large-img{
+    display:block;
+    width:min(760px, 100%);
+    height:auto;
+    margin:0 auto;
+    object-fit:contain;
 }
 /* contact */
 #pick p{
@@ -529,16 +563,8 @@ body.detail-popup-open{
     .hobby > div{
         margin-top: 30px;
     }
-    .web-design-cards{
-        grid-template-columns:repeat(3, 1fr);
-    }
-    .web-design-cards > li:last-child{
-        grid-column:auto;
-    }
-    .web-design-cards > li:last-child .web-design-thumb{
-        aspect-ratio:1 / 1;
-    }
-    .detail-thumb-grid{
+    .detail-thumb-grid,
+    .works-thumb-grid{
         grid-template-columns:repeat(3, 1fr);
     }
     .web_works > li{
@@ -576,6 +602,13 @@ body.detail-popup-open{
     }
 }
 @media(min-width:1200px){
+    .worksSwiper{
+        padding-bottom:10px;
+    }
+    .works-swipe-hint,
+    .worksSwiper .swiper-pagination{
+        display:none;
+    }
     .myphoto{
         flex-basis:25%;
     }
