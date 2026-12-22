@@ -137,14 +137,14 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
         ekmf: {title:'EKMF 신년파티', role:'행사 디자인', desc:'행사 분위기에 맞춰 제작한 신년파티 디자인입니다.', items:[
             {title:'EKMF 신년파티', sub:'행사 디자인', img:'img/2025_NewYearParty_insta_01.png'}]},
         magazine: {title:'잡지', role:'담당 지면 편집 디자인', desc:'기존 지면의 톤과 가이드를 유지하며 담당 지면을 제작했습니다.', items:[
-            {title:'Tascam', sub:'avMIX 2027년 1월호 SS-R300N', img:'img/print_magazine_01.jpg'},
-            {title:'sE Electronics', sub:'avMIX 2027년 1월호 V8', img:'img/print_magazine_02.jpg'},
-            {title:'잡지 지면 03', sub:'담당 지면', img:'img/print_magazine_03.jpg'},
-            {title:'잡지 지면 04', sub:'담당 지면', img:'img/print_magazine_04.jpg'},
-            {title:'잡지 지면 05', sub:'담당 지면', img:'img/print_magazine_05.jpg'},
-            {title:'잡지 지면 06', sub:'담당 지면', img:'img/print_magazine_06.jpg'},
-            {title:'잡지 지면 06', sub:'담당 지면', img:'img/print_magazine_07.jpg'},
-            {title:'잡지 지면 06', sub:'담당 지면', img:'img/print_magazine_08.jpg'}]},
+            {title:'잡지 지면 01', date:'확인 필요', brand:'확인 필요', product:'확인 필요', img:'img/print_magazine_01.jpg'},
+            {title:'잡지 지면 02', date:'확인 필요', brand:'확인 필요', product:'확인 필요', img:'img/print_magazine_02.jpg'},
+            {title:'잡지 지면 03', date:'확인 필요', brand:'확인 필요', product:'확인 필요', img:'img/print_magazine_03.jpg'},
+            {title:'잡지 지면 04', date:'확인 필요', brand:'확인 필요', product:'확인 필요', img:'img/print_magazine_04.jpg'},
+            {title:'잡지 지면 05', date:'확인 필요', brand:'확인 필요', product:'확인 필요', img:'img/print_magazine_05.jpg'},
+            {title:'잡지 지면 06', date:'확인 필요', brand:'확인 필요', product:'확인 필요', img:'img/print_magazine_06.jpg'},
+            {title:'잡지 지면 07', date:'확인 필요', brand:'확인 필요', product:'확인 필요', img:'img/print_magazine_07.jpg'},
+            {title:'잡지 지면 08', date:'확인 필요', brand:'확인 필요', product:'확인 필요', img:'img/print_magazine_08.jpg'}]},
         catalog: {title:'카탈로그', role:'번역 레이아웃 · 신제품 페이지 제작', desc:'해외 카탈로그의 디자인 가이드를 유지하며 번역 레이아웃을 조정하고, 신제품 페이지를 같은 디자인으로 추가 제작했습니다.', hero:true, items:[
             {title:'Waves 카탈로그', sub:'카탈로그 표지', img:'img/print_catalog_waves_cover.jpg', pdf:'pdf/catalog_waves.pdf'},
             {title:'BirdDog 카탈로그', sub:'카탈로그 표지', img:'img/print_catalog_birddog_cover.jpg', pdf:'pdf/catalog_birddog.pdf'},
@@ -162,7 +162,7 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
     function closePopup(){popup.classList.remove('is-open');popup.setAttribute('aria-hidden','true');document.body.classList.remove('works-popup-open');}
     function openViewer(item){
         document.getElementById('worksViewerTitle').textContent=item.title;
-        document.getElementById('worksViewerSub').textContent=item.sub;
+        document.getElementById('worksViewerSub').textContent=(item.date||item.brand||item.product) ? '광고일 '+(item.date||'확인 필요')+' · 브랜드 '+(item.brand||'확인 필요')+' · 제품명 '+(item.product||'확인 필요') : item.sub;
         var img=document.getElementById('worksLargeImg');
         img.src=item.img; img.alt=item.title+' 전체 이미지';
         listView.style.display='none'; viewer.classList.add('is-open'); panel.scrollTop=0;
@@ -176,7 +176,7 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
         project.items.forEach(function(item){
             var li=document.createElement('li');
             var button=document.createElement('button');
-            button.type='button'; button.className='works-thumb-card';
+            button.type='button'; button.className='works-thumb-card'+(key==='catalog'?' is-catalog':'');
             button.innerHTML='<span class="works-thumb"><img src="'+item.img+'" alt="'+item.title+' 썸네일"></span><span class="works-item-title">'+item.title+'</span>';
             button.addEventListener('click',function(){openViewer(item);});
             li.appendChild(button);
