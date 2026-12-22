@@ -153,9 +153,18 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
             {title:'개스터 티셔츠', sub:'티셔츠 굿즈 · 3장', img:'img/print_goods_tshirt.jpg', imgs:['img/print_goods_tshirt.jpg','img/print_goods_tshirt-1.jpg','img/print_goods_tshirt-2.jpg']},
             {title:'띠부띠부씰 01', sub:'스티커 굿즈 · 3장', img:'img/print_goods_sticker_01.jpg', imgs:['img/print_goods_sticker_01.jpg','img/print_goods_sticker_01-1.jpg','img/print_goods_sticker_01-2.jpg']},
             {title:'띠부띠부씰 02', sub:'스티커 굿즈 · 3장', img:'img/print_goods_sticker_02.jpg', imgs:['img/print_goods_sticker_02.jpg','img/print_goods_sticker_02-1.jpg','img/print_goods_sticker_02-2.jpg']},
-            {title:'액자 01', sub:'액자 굿즈 · 3장', img:'img/print_goods_frame_01.jpg', imgs:['img/print_goods_frame_01.jpg','img/print_goods_frame_01-1.jpg','img/print_goods_frame_01-2.jpg']},
-            {title:'액자 02', sub:'액자 굿즈 · 2장', img:'img/print_goods_frame_02.jpg', imgs:['img/print_goods_frame_02.jpg','img/print_goods_frame_02-1.jpg']},
-            {title:'컵', sub:'실사용 굿즈 · 3장', img:'img/print_goods_cup.jpg', imgs:['img/print_goods_cup.jpg','img/print_goods_cup-1.jpg','img/print_goods_cup-2.jpg']}]}
+            {title:'액자 01', sub:'액자 굿즈 · 2장', img:'img/print_goods_frame_01.jpg', imgs:['img/print_goods_frame_01.jpg','img/print_goods_frame_01-1.jpg']},
+            {title:'액자 02', sub:'액자 굿즈 · 3장', img:'img/print_goods_frame_02.jpg', imgs:['img/print_goods_frame_02.jpg','img/print_goods_frame_02-1.jpg','img/print_goods_frame_02-2.jpg']},
+            {title:'컵', sub:'실사용 굿즈 · 3장', img:'img/print_goods_cup.jpg', imgs:['img/print_goods_cup.jpg','img/print_goods_cup-1.jpg','img/print_goods_cup-2.jpg']}]},
+        drawing: {title:'간단한 드로잉', role:'취미', desc:'캐릭터와 일러스트를 그리며 표현의 폭을 넓힙니다.', items:[
+            {title:'드로잉 01', sub:'간단한 드로잉', img:'img/hobby_drawing_01.jpg'},
+            {title:'드로잉 02', sub:'간단한 드로잉', img:'img/hobby_drawing_02.jpg'},
+            {title:'드로잉 03', sub:'간단한 드로잉', img:'img/hobby_drawing_03.jpg'},
+            {title:'드로잉 04', sub:'간단한 드로잉', img:'img/hobby_drawing_04.jpg'},
+            {title:'드로잉 05', sub:'간단한 드로잉', img:'img/hobby_drawing_05.jpg'},
+            {title:'드로잉 06', sub:'간단한 드로잉', img:'img/hobby_drawing_06.jpg'},
+            {title:'드로잉 07', sub:'간단한 드로잉', img:'img/hobby_drawing_07.jpg'},
+            {title:'드로잉 08', sub:'간단한 드로잉', img:'img/hobby_drawing_08.jpg'}]}
     };
     var popup=document.getElementById('worksPopup');
     var panel=document.getElementById('worksPopupPanel');
@@ -240,6 +249,7 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
     }
     document.querySelectorAll('[data-project]').forEach(function(card){
         card.addEventListener('click',function(){openPopup(card.dataset.project);});
+        card.addEventListener('keydown',function(event){if(event.key==='Enter'||event.key===' '){event.preventDefault();openPopup(card.dataset.project);}});
     });
     document.getElementById('closeWorksPopup').addEventListener('click',closePopup);
     document.getElementById('backWorksList').addEventListener('click',showList);
