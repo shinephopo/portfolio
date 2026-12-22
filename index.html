@@ -144,17 +144,17 @@
                         </div>
                         <p class="detail-popup-desc">제품 특징과 구매 정보를 읽기 쉬운 순서로 구성한 상세페이지 선별본입니다.</p>
                         <ul class="detail-thumb-grid">
-                            <li><button type="button" class="detail-thumb-card" data-title="신공주밤 알참 밤3종" data-company="양킴스튜디오" data-long="img/web_detail_long_01.jpg"><span class="detail-thumb"><img src="img/web_detail_thumb_01.jpg" alt="상세페이지 01 썸네일"></span><span>상세페이지 01</span></button></li>
-                            <li><button type="button" class="detail-thumb-card" data-title="상세페이지 02" data-company="업체명 02" data-long="img/web_detail_long_02.jpg"><span class="detail-thumb"><img src="img/web_detail_thumb_02.jpg" alt="상세페이지 02 썸네일"></span><span>상세페이지 02</span></button></li>
-                            <li><button type="button" class="detail-thumb-card" data-title="Hilo" data-company="Lynx 03" data-long="img/web_detail_long_03.jpg"><span class="detail-thumb"><img src="img/web_detail_thumb_03.jpg" alt="상세페이지 03 썸네일"></span><span>상세페이지 03</span></button></li>
-                            <li><button type="button" class="detail-thumb-card" data-title="Resason13" data-company="Reason" data-long="img/web_detail_long_04.jpg"><span class="detail-thumb"><img src="img/web_detail_thumb_04.jpg" alt="상세페이지 04 썸네일"></span><span>상세페이지 04</span></button></li>
-                            <li><button type="button" class="detail-thumb-card" data-title="Aurora" data-company="iZOTOPE" data-long="img/web_detail_long_05.jpg"><span class="detail-thumb"><img src="img/web_detail_thumb_05.jpg" alt="상세페이지 05 썸네일"></span><span>상세페이지 05</span></button></li>
-                            <li><button type="button" class="detail-thumb-card" data-title="CARBON" data-company="UJAM" data-long="img/web_detail_long_06.jpg"><span class="detail-thumb"><img src="img/web_detail_thumb_06.jpg" alt="상세페이지 06 썸네일"></span><span>상세페이지 06</span></button></li>
+                            <li><button type="button" class="detail-thumb-card" data-title="상세페이지 01" data-company="업체명 01" data-longs="img/web_detail_long_01-1.jpg,img/web_detail_long_01-2.jpg"><span class="detail-thumb"><img src="img/web_detail_thumb_01.jpg" alt="상세페이지 01 썸네일"></span><span>상세페이지 01</span></button></li>
+                            <li><button type="button" class="detail-thumb-card" data-title="상세페이지 02" data-company="업체명 02" data-longs="img/web_detail_long_02.jpg"><span class="detail-thumb"><img src="img/web_detail_thumb_02.jpg" alt="상세페이지 02 썸네일"></span><span>상세페이지 02</span></button></li>
+                            <li><button type="button" class="detail-thumb-card" data-title="상세페이지 03" data-company="업체명 03" data-longs="img/web_detail_long_03-1.jpg,img/web_detail_long_03-2.jpg,img/web_detail_long_03-3.jpg,img/web_detail_long_03-4.jpg,img/web_detail_long_03-5.jpg"><span class="detail-thumb"><img src="img/web_detail_thumb_03.jpg" alt="상세페이지 03 썸네일"></span><span>상세페이지 03</span></button></li>
+                            <li><button type="button" class="detail-thumb-card" data-title="상세페이지 04" data-company="업체명 04" data-longs="img/web_detail_long_04-1.jpg,img/web_detail_long_04-2.jpg,img/web_detail_long_04-3.jpg"><span class="detail-thumb"><img src="img/web_detail_thumb_04.jpg" alt="상세페이지 04 썸네일"></span><span>상세페이지 04</span></button></li>
+                            <li><button type="button" class="detail-thumb-card" data-title="상세페이지 05" data-company="업체명 05" data-longs="img/web_detail_long_05-1.jpg,img/web_detail_long_05-2.jpg"><span class="detail-thumb"><img src="img/detail_thumb_05.jpg" alt="상세페이지 05 썸네일"></span><span>상세페이지 05</span></button></li>
+                            <li><button type="button" class="detail-thumb-card" data-title="상세페이지 06" data-company="업체명 06" data-longs="img/web_detail_long_06-1.jpg.jpg,img/web_detail_long_06-2.jpg.jpg,img/web_detail_long_06-3.jpg.jpg"><span class="detail-thumb"><img src="img/detail_thumb_06.jpg" alt="상세페이지 06 썸네일"></span><span>상세페이지 06</span></button></li>
                         </ul>
                     </div>
                     <div class="detail-viewer" id="detailViewer">
-                        <div class="detail-viewer-head"><div><h2 id="detailViewerTitle">신공주밤 알참 밤3종</h2><p class="detail-company" id="detailCompany">양킴스튜디오</p></div><button type="button" class="detail-popup-btn" id="backDetailList">목록으로</button></div>
-                        <img class="detail-long-img" id="detailLongImg" src="img/web_detail_long_01.jpg" alt="상세페이지 01 공주양킴스튜디오"><img class="detail-long-img" id="detailLongImg" src="img/web_detail_long_01-1.jpg" alt="상세페이지 01 공주양킴스튜디오2"><img class="detail-long-img" id="detailLongImg" src="img/web_detail_long_01-2.jpg" alt="상세페이지 01 공주양킴스튜디오3">
+                        <div class="detail-viewer-head"><div><h2 id="detailViewerTitle">상세페이지 01</h2><p class="detail-company" id="detailCompany">업체명 01</p></div><button type="button" class="detail-popup-btn" id="backDetailList">목록으로</button></div>
+                        <div id="detailLongImages"></div>
                     </div>
                 </div>
             </div>
@@ -202,7 +202,7 @@
             var viewer = document.getElementById('detailViewer');
             var viewerTitle = document.getElementById('detailViewerTitle');
             var company = document.getElementById('detailCompany');
-            var longImg = document.getElementById('detailLongImg');
+            var longImages = document.getElementById('detailLongImages');
             function showList() { viewer.classList.remove('is-open'); listView.style.display = 'block'; panel.scrollTop = 0; }
             function openPopup() { showList(); popup.classList.add('is-open'); popup.setAttribute('aria-hidden', 'false'); document.body.classList.add('detail-popup-open'); }
             function closePopup() { popup.classList.remove('is-open'); popup.setAttribute('aria-hidden', 'true'); document.body.classList.remove('detail-popup-open'); }
@@ -213,8 +213,14 @@
                 card.addEventListener('click', function () {
                     viewerTitle.textContent = card.dataset.title;
                     company.textContent = card.dataset.company;
-                    longImg.src = card.dataset.long;
-                    longImg.alt = card.dataset.title + ' 전체 이미지';
+                    longImages.innerHTML = '';
+                    (card.dataset.longs || card.dataset.long || '').split(',').forEach(function (src, index) {
+                        var img = document.createElement('img');
+                        img.className = 'detail-long-img';
+                        img.src = src.trim();
+                        img.alt = card.dataset.title + ' 전체 이미지 ' + (index + 1);
+                        longImages.appendChild(img);
+                    });
                     listView.style.display = 'none';
                     viewer.classList.add('is-open');
                     panel.scrollTop = 0;
