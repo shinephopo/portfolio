@@ -439,6 +439,8 @@ body.works-popup-open{
     object-fit:cover;
     object-position:top center;
 }
+.works-thumb-card.is-catalog .works-thumb{background-color:#f2f2f2}
+.works-thumb-card.is-catalog .works-thumb img{object-fit:contain;object-position:center}
 .detail-viewer,
 .works-viewer{
     display:none;
