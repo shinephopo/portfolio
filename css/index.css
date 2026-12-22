@@ -241,6 +241,9 @@ h2{
     padding:0;
     list-style:none;
 }
+.worksSwiper .swiper-wrapper{
+    align-items:flex-start;
+}
 .worksSwiper .swiper-slide{
     height:auto;
 }
