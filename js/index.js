@@ -150,8 +150,12 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
             {title:'BirdDog 카탈로그', sub:'카탈로그 표지', img:'img/print_catalog_birddog_cover.jpg', pdf:'pdf/catalog_birddog.pdf'},
             {title:'Acousticline 카탈로그', sub:'카탈로그 표지', img:'img/print_catalog_acousticline_cover.jpg', pdf:'pdf/catalog_acousticline.pdf'}]},
         goods: {title:'굿즈 제작', role:'굿즈 디자인 · 제작', desc:'캐릭터와 실사용 굿즈를 인쇄·제작 사양에 맞춰 완성했습니다.', items:[
-            {title:'띠부씰', sub:'스티커 굿즈', img:'img/print_goods_sticker.jpg'},
-            {title:'머그컵', sub:'실사용 굿즈', img:'img/print_goods_mug.jpg'}]}
+            {title:'개스터 티셔츠', sub:'티셔츠 굿즈 · 3장', img:'img/print_goods_tshirt.jpg', imgs:['img/print_goods_tshirt.jpg','img/print_goods_tshirt-1.jpg','img/print_goods_tshirt-2.jpg']},
+            {title:'띠부띠부씰 01', sub:'스티커 굿즈 · 3장', img:'img/print_goods_sticker_01.jpg', imgs:['img/print_goods_sticker_01.jpg','img/print_goods_sticker_01-1.jpg','img/print_goods_sticker_01-2.jpg']},
+            {title:'띠부띠부씰 02', sub:'스티커 굿즈 · 3장', img:'img/print_goods_sticker_02.jpg', imgs:['img/print_goods_sticker_02.jpg','img/print_goods_sticker_02-1.jpg','img/print_goods_sticker_02-2.jpg']},
+            {title:'액자 01', sub:'액자 굿즈 · 2장', img:'img/print_goods_frame_01.jpg', imgs:['img/print_goods_frame_01.jpg','img/print_goods_frame_01-1.jpg']},
+            {title:'액자 02', sub:'액자 굿즈 · 3장', img:'img/print_goods_frame_02.jpg', imgs:['img/print_goods_frame_02.jpg','img/print_goods_frame_02-1.jpg','img/print_goods_frame_02-2.jpg']},
+            {title:'컵', sub:'실사용 굿즈 · 3장', img:'img/print_goods_cup.jpg', imgs:['img/print_goods_cup.jpg','img/print_goods_cup-1.jpg','img/print_goods_cup-2.jpg']}]}
     };
     var popup=document.getElementById('worksPopup');
     var panel=document.getElementById('worksPopupPanel');
@@ -179,7 +183,14 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
         document.getElementById('worksViewerTitle').textContent=item.title;
         document.getElementById('worksViewerSub').textContent=(item.date||item.brand||item.product) ? '광고일 '+(item.date||'확인 필요')+' · 브랜드 '+(item.brand||'확인 필요')+' · 제품명 '+(item.product||'확인 필요') : item.sub;
         var img=document.getElementById('worksLargeImg');
-        if(item.slides && item.slides.length){
+        var stack=document.getElementById('worksStackImages');
+        stack.classList.remove('is-visible'); stack.innerHTML='';
+        if(item.imgs && item.imgs.length){
+            img.style.display='none';
+            slideWrap.classList.remove('is-visible'); slideTrack.innerHTML='';
+            item.imgs.forEach(function(src,index){var stackImg=document.createElement('img');stackImg.src=src;stackImg.alt=item.title+' '+(index+1)+'번째 이미지';stack.appendChild(stackImg);});
+            stack.classList.add('is-visible');
+        }else if(item.slides && item.slides.length){
             img.style.display='none';
             slideWrap.classList.add('is-visible');
             slideTrack.innerHTML='';
