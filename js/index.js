@@ -116,8 +116,7 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
         cardnews: {title:'카드뉴스', role:'SNS 콘텐츠 디자인', desc:'제품 정보와 행사 소식을 SNS에서 쉽게 읽히도록 구성한 카드뉴스입니다. 시리즈를 누르면 좌우로 넘겨볼 수 있습니다.', items:[
             {title:'카드뉴스 01', sub:'4장 · 좌우로 넘겨보기', img:'img/web_cardnews_01.jpg', slides:['img/web_cardnews_01.jpg','img/web_cardnews_01-1.jpg','img/web_cardnews_01-2.jpg','img/web_cardnews_01-3.jpg']},
             {title:'카드뉴스 02', sub:'6장 · 좌우로 넘겨보기', img:'img/web_cardnews_02.jpg', slides:['img/web_cardnews_02.jpg','img/web_cardnews_02-1.jpg','img/web_cardnews_02-2.jpg','img/web_cardnews_02-3.jpg','img/web_cardnews_02-4.jpg','img/web_cardnews_02-5.jpg']},
-            {title:'카드뉴스 03', sub:'7장 · 좌우로 넘겨보기', img:'img/web_cardnews_03.jpg', slides:['img/web_cardnews_03.jpg','img/web_cardnews_03-1.jpg','img/web_cardnews_03-2.jpg','img/web_cardnews_03-3.jpg','img/web_cardnews_03-4.jpg','img/web_cardnews_03-5.jpg','img/web_cardnews_03-6.jpg']},
-            {title:'카드뉴스 04', sub:'6장 · 좌우로 넘겨보기', img:'img/web_cardnews_04.jpg', slides:['img/web_cardnews_04.jpg','img/web_cardnews_04-1.jpg','img/web_cardnews_04-2.jpg','img/web_cardnews_04-3.jpg','img/web_cardnews_04-4.jpg','img/web_cardnews_04-5.jpg']}]},]},
+            {title:'카드뉴스 03', sub:'7장 · 좌우로 넘겨보기', img:'img/web_cardnews_03.jpg', slides:['img/web_cardnews_03.jpg','img/web_cardnews_03-1.jpg','img/web_cardnews_03-2.jpg','img/web_cardnews_03-3.jpg','img/web_cardnews_03-4.jpg','img/web_cardnews_03-5.jpg','img/web_cardnews_03-6.jpg']}]},
         deity: {title:'Deity 세미나', role:'행사 제작물 디자인', desc:'온라인 홍보부터 현장 안내물까지 이어지는 세미나 제작물입니다.', items:[
             {title:'카드뉴스', sub:'온라인 홍보', img:'img/event_deity_cardnews.jpg'},
             {title:'포스터', sub:'행사 홍보', img:'img/event_deity_poster.jpg'},
@@ -234,4 +233,34 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
     document.getElementById('backWorksList').addEventListener('click',showList);
     popup.addEventListener('click',function(event){if(event.target===popup)closePopup();});
     document.addEventListener('keydown',function(event){if(event.key==='Escape'&&popup.classList.contains('is-open'))closePopup();});
+})();
+
+
+// 취미 템플릿 팝업
+(function () {
+    var popup=document.getElementById('templatePopup');
+    var openButton=document.getElementById('openTemplatePopup');
+    if(!popup || !openButton) return;
+    function openPopup(){
+        popup.classList.add('is-open');
+        popup.setAttribute('aria-hidden','false');
+        document.body.classList.add('works-popup-open');
+    }
+    function closePopup(){
+        popup.classList.remove('is-open');
+        popup.setAttribute('aria-hidden','true');
+        document.body.classList.remove('works-popup-open');
+    }
+    openButton.addEventListener('click',openPopup);
+    openButton.addEventListener('keydown',function(event){
+        if(event.key==='Enter' || event.key===' '){
+            event.preventDefault();
+            openPopup();
+        }
+    });
+    document.getElementById('closeTemplatePopup').addEventListener('click',closePopup);
+    popup.addEventListener('click',function(event){if(event.target===popup)closePopup();});
+    document.addEventListener('keydown',function(event){
+        if(event.key==='Escape' && popup.classList.contains('is-open')) closePopup();
+    });
 })();
