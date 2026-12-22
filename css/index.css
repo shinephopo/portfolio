@@ -476,20 +476,22 @@ body.works-popup-open{
 /* 작업물 팝업 추가 요소 */
 .works-popup-hero{
     display:none;
-    aspect-ratio:16 / 9;
     margin-top:18px;
     overflow:hidden;
     border-radius:10px;
-    background-color:#dddddd;
+    background-color:#f2f2f2;
 }
 .works-popup-hero.is-visible{
     display:block;
 }
 .works-popup-hero img{
     display:block;
-    width:100%;
-    height:100%;
-    object-fit:cover;
+    width:auto;
+    max-width:100%;
+    height:auto;
+    max-height:560px;
+    margin:0 auto;
+    object-fit:contain;
 }
 .works-item-title{
     display:block;
