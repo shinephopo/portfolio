@@ -167,7 +167,8 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
         img.src=item.img; img.alt=item.title+' 전체 이미지';
         listView.style.display='none'; viewer.classList.add('is-open'); panel.scrollTop=0;
     }
-    function openPopup(project){
+    function openPopup(key){
+        var project=projects[key];
         document.getElementById('worksPopupTitle').textContent=project.title;
         document.getElementById('worksPopupRole').textContent=project.role;
         document.getElementById('worksPopupDesc').textContent=project.desc;
@@ -192,7 +193,7 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
         document.body.classList.add('works-popup-open');
     }
     document.querySelectorAll('[data-project]').forEach(function(card){
-        card.addEventListener('click',function(){openPopup(projects[card.dataset.project]);});
+        card.addEventListener('click',function(){openPopup(card.dataset.project);});
     });
     document.getElementById('closeWorksPopup').addEventListener('click',closePopup);
     document.getElementById('backWorksList').addEventListener('click',showList);
