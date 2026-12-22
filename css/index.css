@@ -247,6 +247,7 @@ h2{
 .web-design-card{
     display:block;
     width:100%;
+    height:auto;
     padding:0;
     border:0;
     background:transparent;
@@ -284,6 +285,12 @@ h2{
     color:#888888;
     font-size:11px;
     white-space:nowrap;
+}
+.web-design-card:hover,
+.detail-thumb-card:hover,
+.works-thumb-card:hover{
+    background:transparent;
+    color:inherit;
 }
 .works-swipe-hint{
     position:absolute;
@@ -369,6 +376,8 @@ body.works-popup-open{
 .detail-popup-btn,
 .works-popup-btn{
     flex:0 0 auto;
+    width:auto;
+    height:auto;
     padding:8px 13px;
     border:0;
     border-radius:999px;
@@ -400,6 +409,7 @@ body.works-popup-open{
 .works-thumb-card{
     display:block;
     width:100%;
+    height:auto;
     padding:0;
     border:0;
     background:transparent;
