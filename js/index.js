@@ -113,11 +113,10 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
             {title:'대배너 02', sub:'프로모션 배너', img:'img/web_banner_02.jpg'},
             {title:'대배너 03', sub:'프로모션 배너', img:'img/web_banner_03.jpg'},
             {title:'대배너 04', sub:'프로모션 배너', img:'img/web_banner_04.jpg'}]},
-        cardnews: {title:'카드뉴스', role:'SNS 콘텐츠 디자인', desc:'제품 정보와 행사 소식을 SNS에서 쉽게 읽히도록 구성한 카드뉴스입니다.', items:[
-            {title:'카드뉴스 01', sub:'SNS 콘텐츠', img:'img/web_cardnews_01.jpg'},
-            {title:'카드뉴스 02', sub:'SNS 콘텐츠', img:'img/web_cardnews_02.jpg'},
-            {title:'카드뉴스 03', sub:'SNS 콘텐츠', img:'img/web_cardnews_03.jpg'},
-            {title:'카드뉴스 04', sub:'SNS 콘텐츠', img:'img/web_cardnews_04.jpg'}]},
+        cardnews: {title:'카드뉴스', role:'SNS 콘텐츠 디자인', desc:'제품 정보와 행사 소식을 SNS에서 쉽게 읽히도록 구성한 카드뉴스입니다. 시리즈를 누르면 좌우로 넘겨볼 수 있습니다.', items:[
+            {title:'카드뉴스 01', sub:'4장 · 좌우로 넘겨보기', img:'img/web_cardnews_01.jpg', slides:['img/web_cardnews_01.jpg','img/web_cardnews_01-1.jpg','img/web_cardnews_01-2.jpg','img/web_cardnews_01-3.jpg']},
+            {title:'카드뉴스 02', sub:'6장 · 좌우로 넘겨보기', img:'img/web_cardnews_02.jpg', slides:['img/web_cardnews_02.jpg','img/web_cardnews_02-1.jpg','img/web_cardnews_02-2.jpg','img/web_cardnews_02-3.jpg','img/web_cardnews_02-4.jpg','img/web_cardnews_02-5.jpg']},
+            {title:'카드뉴스 03', sub:'7장 · 좌우로 넘겨보기', img:'img/web_cardnews_03.jpg', slides:['img/web_cardnews_03.jpg','img/web_cardnews_03-1.jpg','img/web_cardnews_03-2.jpg','img/web_cardnews_03-3.jpg','img/web_cardnews_03-4.jpg','img/web_cardnews_03-5.jpg','img/web_cardnews_03-6.jpg']}]},
         deity: {title:'Deity 세미나', role:'행사 제작물 디자인', desc:'온라인 홍보부터 현장 안내물까지 이어지는 세미나 제작물입니다.', items:[
             {title:'카드뉴스', sub:'온라인 홍보', img:'img/event_deity_cardnews.jpg'},
             {title:'포스터', sub:'행사 홍보', img:'img/event_deity_poster.jpg'},
@@ -160,11 +159,46 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
     var grid=document.getElementById('worksThumbGrid');
     function showList(){viewer.classList.remove('is-open');listView.style.display='block';panel.scrollTop=0;}
     function closePopup(){popup.classList.remove('is-open');popup.setAttribute('aria-hidden','true');document.body.classList.remove('works-popup-open');}
+    var slideWrap=document.getElementById('worksSlideWrap');
+    var slideTrack=document.getElementById('worksSlideTrack');
+    var slideCount=document.getElementById('worksSlideCount');
+    function updateSlideCount(){
+        if(!slideTrack.children.length) return;
+        var index=Math.round(slideTrack.scrollLeft / slideTrack.clientWidth);
+        index=Math.max(0,Math.min(index,slideTrack.children.length-1));
+        slideCount.textContent=(index+1)+' / '+slideTrack.children.length;
+    }
+    function moveSlide(direction){
+        slideTrack.scrollBy({left:direction*slideTrack.clientWidth,behavior:'smooth'});
+    }
+    slideTrack.addEventListener('scroll',function(){window.requestAnimationFrame(updateSlideCount);});
+    document.getElementById('worksSlidePrev').addEventListener('click',function(){moveSlide(-1);});
+    document.getElementById('worksSlideNext').addEventListener('click',function(){moveSlide(1);});
     function openViewer(item){
         document.getElementById('worksViewerTitle').textContent=item.title;
         document.getElementById('worksViewerSub').textContent=(item.date||item.brand||item.product) ? '광고일 '+(item.date||'확인 필요')+' · 브랜드 '+(item.brand||'확인 필요')+' · 제품명 '+(item.product||'확인 필요') : item.sub;
         var img=document.getElementById('worksLargeImg');
-        img.src=item.img; img.alt=item.title+' 전체 이미지';
+        if(item.slides && item.slides.length){
+            img.style.display='none';
+            slideWrap.classList.add('is-visible');
+            slideTrack.innerHTML='';
+            item.slides.forEach(function(src,index){
+                var slide=document.createElement('div');
+                slide.className='works-slide';
+                var slideImg=document.createElement('img');
+                slideImg.src=src;
+                slideImg.alt=item.title+' '+(index+1)+'번째 이미지';
+                slide.appendChild(slideImg);
+                slideTrack.appendChild(slide);
+            });
+            slideTrack.scrollLeft=0;
+            updateSlideCount();
+        }else{
+            slideWrap.classList.remove('is-visible');
+            slideTrack.innerHTML='';
+            img.style.display='block';
+            img.src=item.img; img.alt=item.title+' 전체 이미지';
+        }
         listView.style.display='none'; viewer.classList.add('is-open'); panel.scrollTop=0;
     }
     function openPopup(key){
