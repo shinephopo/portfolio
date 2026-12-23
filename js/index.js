@@ -137,7 +137,7 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
             {title:'컵', sub:'행사 굿즈', img:'img/event_fair_cup.jpg'}]},
         ekmf: {title:'EKMF 신년파티', role:'행사 디자인', desc:'행사 분위기에 맞춰 제작한 신년파티 디자인입니다.', items:[
             {title:'EKMF 신년파티', sub:'행사 디자인', img:'img/2025_NewYearParty_insta_01.png'}]},
-        magazine: {title:'잡지', role:'담당 지면 편집 디자인', desc:'기존 지면의 톤과 가이드를 유지하며 담당 지면을 제작했습니다.', items:[
+        magazine: {title:'잡지', role:'담당 지면 편집 디자인', desc:'기존 지면의 톤과 가이드를 유지하며 담당 지면을 제작했습니다.', hero:true, heroWide:true, heroImg:'img/print_magazine_stack.jpg', heroAlt:'실제 잡지들을 꽂아놓은 사진', items:[
             {title:'잡지 지면 01', date:'확인 필요', brand:'확인 필요', product:'확인 필요', img:'img/print_magazine_01.jpg'},
             {title:'잡지 지면 02', date:'확인 필요', brand:'확인 필요', product:'확인 필요', img:'img/print_magazine_02.jpg'},
             {title:'잡지 지면 03', date:'확인 필요', brand:'확인 필요', product:'확인 필요', img:'img/print_magazine_03.jpg'},
@@ -146,7 +146,7 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
             {title:'잡지 지면 06', date:'확인 필요', brand:'확인 필요', product:'확인 필요', img:'img/print_magazine_06.jpg'},
             {title:'잡지 지면 07', date:'확인 필요', brand:'확인 필요', product:'확인 필요', img:'img/print_magazine_07.jpg'},
             {title:'잡지 지면 08', date:'확인 필요', brand:'확인 필요', product:'확인 필요', img:'img/print_magazine_08.jpg'}]},
-        catalog: {title:'카탈로그', role:'번역 레이아웃 · 신제품 페이지 제작', desc:'해외 카탈로그의 디자인 가이드를 유지하며 번역 레이아웃을 조정하고, 신제품 페이지를 같은 디자인으로 추가 제작했습니다.', hero:true, items:[
+        catalog: {title:'카탈로그', role:'번역 레이아웃 · 신제품 페이지 제작', desc:'해외 카탈로그의 디자인 가이드를 유지하며 번역 레이아웃을 조정하고, 신제품 페이지를 같은 디자인으로 추가 제작했습니다.', hero:true, heroImg:'img/print_catalog_place.jpg', heroAlt:'카탈로그 현장 배치 사진', items:[
             {title:'Waves 카탈로그', sub:'카탈로그 표지', img:'img/print_catalog_waves_cover.jpg', pdf:'pdf/catalog_waves.pdf'},
             {title:'BirdDog 카탈로그', sub:'카탈로그 표지', img:'img/print_catalog_birddog_cover.jpg', pdf:'pdf/catalog_birddog.pdf'},
             {title:'Acousticline 카탈로그', sub:'카탈로그 표지', img:'img/print_catalog_acousticline_cover.jpg', pdf:'pdf/catalog_acousticline.pdf'}]},
@@ -232,7 +232,10 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
         document.getElementById('worksPopupTitle').textContent=project.title;
         document.getElementById('worksPopupRole').textContent=project.role;
         document.getElementById('worksPopupDesc').textContent=project.desc;
-        document.getElementById('worksPopupHero').classList.toggle('is-visible', !!project.hero);
+        var popupHero=document.getElementById('worksPopupHero');
+        popupHero.classList.toggle('is-visible', !!project.hero);
+        popupHero.classList.toggle('is-wide', !!project.heroWide);
+        if(project.heroImg){var heroImg=document.getElementById('worksPopupHeroImg');heroImg.src=project.heroImg;heroImg.alt=project.heroAlt||project.title+' 대표 사진';}
         var popupStack=document.getElementById('worksPopupStack');
         popupStack.innerHTML='';
         popupStack.classList.toggle('is-visible', !!project.stack);
