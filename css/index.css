@@ -309,11 +309,12 @@ h2{
     position:absolute;
     left:0;
     right:0;
-    bottom:23px;
+    bottom:-2px;
     margin:0;
     text-align:center;
     color:#888888;
     font-size:12px;
+    line-height:1.2;
     font-weight:300;
 }
 .worksSwiper .swiper-pagination{
