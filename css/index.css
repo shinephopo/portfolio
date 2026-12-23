@@ -535,6 +535,9 @@ body.works-popup-open{
     margin:0 auto;
 }
 .works-slide-wrap.is-visible{display:block}
+.works-slide-wrap.is-portrait{
+    width:min(608px, 57.6vh, 100%);
+}
 .works-slide-track{
     display:flex;
     overflow-x:auto;
