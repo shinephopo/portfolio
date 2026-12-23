@@ -155,8 +155,12 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
             {title:'띠부띠부씰 01', sub:'스티커 굿즈 · 3장', img:'img/print_goods_sticker_01.jpg', imgs:['img/print_goods_sticker_01.jpg','img/print_goods_sticker_01-1.jpg','img/print_goods_sticker_01-2.jpg']},
             {title:'띠부띠부씰 02', sub:'스티커 굿즈 · 3장', img:'img/print_goods_sticker_02.jpg', imgs:['img/print_goods_sticker_02.jpg','img/print_goods_sticker_02-1.jpg','img/print_goods_sticker_02-2.jpg']},
             {title:'액자 01', sub:'액자 굿즈 · 3장', img:'img/print_goods_frame_01.jpg', imgs:['img/print_goods_frame_01.jpg','img/print_goods_frame_01-1.jpg','img/print_goods_frame_01-2.jpg']},
-            {title:'액자 02', sub:'액자 굿즈 · 3장', img:'img/print_goods_frame_02.jpg', imgs:['img/print_goods_frame_02.jpg','img/print_goods_frame_02-1.jpg','img/print_goods_frame_02-2.jpg']},
+            {title:'액자 02', sub:'액자 굿즈 · 2장', img:'img/print_goods_frame_02.jpg', imgs:['img/print_goods_frame_02.jpg','img/print_goods_frame_02-1.jpg']},
             {title:'컵', sub:'실사용 굿즈 · 3장', img:'img/print_goods_cup.jpg', imgs:['img/print_goods_cup.jpg','img/print_goods_cup-1.jpg','img/print_goods_cup-2.jpg']}]},
+        museum: {title:'충남역사박물관 마을 지도', role:'지도 일러스트 제작', desc:'건물의 특징을 단순화한 일러스트로 마을 지도를 제작했고, 완성본은 충남역사박물관에 전시됐습니다.', stack:true, items:[
+            {title:'전시 현장', sub:'충남역사박물관 전시 모습', img:'img/print_museum_exhibit.jpg', hero:true},
+            {title:'완성본', sub:'실제 제작된 마을 지도', img:'img/print_museum_done.jpg'},
+            {title:'일러스트 원본', sub:'건물 특징을 단순화한 전체 이미지', img:'img/print_museum_illustration.jpg'}]},
         drawing: {title:'간단한 드로잉', role:'취미', desc:'캐릭터와 일러스트를 그리며 표현의 폭을 넓힙니다.', items:[
             {title:'드로잉 01', sub:'간단한 드로잉', img:'img/hobby_drawing_01.jpg'},
             {title:'드로잉 02', sub:'간단한 드로잉', img:'img/hobby_drawing_02.jpg'},
@@ -229,6 +233,25 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
         document.getElementById('worksPopupRole').textContent=project.role;
         document.getElementById('worksPopupDesc').textContent=project.desc;
         document.getElementById('worksPopupHero').classList.toggle('is-visible', !!project.hero);
+        var popupStack=document.getElementById('worksPopupStack');
+        popupStack.innerHTML='';
+        popupStack.classList.toggle('is-visible', !!project.stack);
+        grid.style.display=project.stack ? 'none' : '';
+        if(project.stack){
+            project.items.forEach(function(item){
+                var figure=document.createElement('figure');
+                figure.className='works-popup-figure'+(item.hero?' is-hero':'');
+                var stackImg=document.createElement('img');
+                stackImg.src=item.img; stackImg.alt=item.title+' 이미지';
+                var caption=document.createElement('figcaption');
+                var captionTitle=document.createElement('strong');
+                captionTitle.textContent=item.title;
+                caption.appendChild(captionTitle);
+                caption.appendChild(document.createTextNode(' · '+item.sub));
+                figure.appendChild(stackImg); figure.appendChild(caption);
+                popupStack.appendChild(figure);
+            });
+        }
         grid.innerHTML='';
         project.items.forEach(function(item){
             var li=document.createElement('li');
