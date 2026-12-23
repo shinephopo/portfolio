@@ -64,6 +64,9 @@ h1~p{
 .text-box p{
     word-break: keep-all;
 }
+.text-box p + p{
+    margin-top:20px;
+}
 /* skill */
 .can{
     background-color: var(--text-color);
@@ -169,10 +172,11 @@ h2{
     display:block;
 }
 .hobby-box h2{
-    margin:12px 0 6px;
+    margin:12px 0 5px;
     font-size:17px;
 }
 .hobby-box p{
+    margin-bottom:19px;
     font-size:14px;
     font-weight:300;
     line-height:1.55;
@@ -233,7 +237,7 @@ h2{
 }
 /* works 공통 카드와 모바일 스와이프 */
 .worksSwiper{
-    padding-bottom:54px;
+    padding-bottom:84px;
     margin-bottom:34px;
 }
 .works-cards{
@@ -667,6 +671,12 @@ body.works-popup-open{
     .hobby-grid{
         grid-template-columns:repeat(2, 1fr);
     }
+    .hobby-box h2{
+        margin-bottom:6px;
+    }
+    .hobby-box p{
+        margin-bottom:0;
+    }
     .hobby > div{
         margin-top: 30px;
     }
@@ -698,6 +708,9 @@ body.works-popup-open{
     }
     .text-box p{
         margin-top: 10px;
+    }
+    .text-box p + p{
+        margin-top:10px;
     }
     #story{
         display:flex;
@@ -731,6 +744,9 @@ body.works-popup-open{
     }
     .text-box p{
         margin-top: 30px;
+    }
+    .text-box p + p{
+        margin-top:30px;
     }
     #info{
         display:flex;
