@@ -487,6 +487,9 @@ body.works-popup-open{
 .works-popup-hero.is-visible{
     display:block;
 }
+.works-popup-hero.is-wide{
+    aspect-ratio:16 / 9;
+}
 .works-popup-hero img{
     display:block;
     width:100%;
