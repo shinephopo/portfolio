@@ -119,7 +119,8 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
             {title:'카드뉴스 03', sub:'7장 · 좌우로 넘겨보기', img:'img/web_cardnews_03.jpg', slides:['img/web_cardnews_03.jpg','img/web_cardnews_03-1.jpg','img/web_cardnews_03-2.jpg','img/web_cardnews_03-3.jpg','img/web_cardnews_03-4.jpg','img/web_cardnews_03-5.jpg','img/web_cardnews_03-6.jpg']},
             {title:'카드뉴스 04', sub:'6장 · 좌우로 넘겨보기', img:'img/web_cardnews_04.png', slides:['img/web_cardnews_04.png','img/web_cardnews_04-1.jpg','img/web_cardnews_04-2.jpg','img/web_cardnews_04-3.jpg','img/web_cardnews_04-4.jpg','img/web_cardnews_04-5.jpg']},
             {title:'카드뉴스 05', sub:'8장 · 좌우로 넘겨보기', img:'img/web_cardnews_05.jpg', slides:['img/web_cardnews_05.jpg','img/web_cardnews_05-1.jpg','img/web_cardnews_05-2.jpg','img/web_cardnews_05-3.jpg','img/web_cardnews_05-4.jpg','img/web_cardnews_05-5.jpg','img/web_cardnews_05-6.jpg','img/web_cardnews_05-7.jpg']},
-            {title:'카드뉴스 06', sub:'7장 · 좌우로 넘겨보기', viewerRatio:'4 / 5', img:'img/web_cardnews_06.jpg', slides:['img/web_cardnews_06.jpg','img/web_cardnews_06-1.jpg','img/web_cardnews_06-2.jpg','img/web_cardnews_06-3.jpg','img/web_cardnews_06-4.jpg','img/web_cardnews_06-5.jpg','img/web_cardnews_06-6.jpg']}]},
+            {title:'카드뉴스 06', sub:'7장 · 좌우로 넘겨보기', viewerRatio:'4 / 5', img:'img/web_cardnews_06.jpg', slides:['img/web_cardnews_06.jpg','img/web_cardnews_06-1.jpg','img/web_cardnews_06-2.jpg','img/web_cardnews_06-3.jpg','img/web_cardnews_06-4.jpg','img/web_cardnews_06-5.jpg','img/web_cardnews_06-6.jpg']},
+            {title:'카드뉴스 07', sub:'2장 · 좌우로 넘겨보기', img:'img/web_cardnews_07.jpg', slides:['img/web_cardnews_07.jpg','img/web_cardnews_07-1.jpg']}]},
         deity: {title:'Deity 세미나', role:'행사 제작물 디자인', desc:'온라인 홍보부터 현장 안내물까지 이어지는 세미나 제작물입니다.', items:[
             {title:'카드뉴스', sub:'온라인 홍보', img:'img/event_deity_cardnews.jpg'},
             {title:'포스터', sub:'행사 홍보', img:'img/event_deity_poster.jpg'},
