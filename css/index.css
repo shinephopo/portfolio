@@ -454,6 +454,11 @@ body.works-popup-open{
 .works-thumb-card.is-catalog .works-thumb img{object-fit:contain;object-position:center}
 .works-thumb-card.is-cardnews .works-thumb{aspect-ratio:1 / 1}
 .works-thumb-card.is-cardnews .works-thumb img{object-fit:cover;object-position:center}
+.works-thumb-grid.is-grouped{grid-template-columns:repeat(3, 1fr)}
+.works-thumb-grid .works-year-label{grid-column:1 / -1;font-size:15px;font-weight:800;margin-top:10px}
+.works-thumb-grid .works-year-label:first-child{margin-top:0}
+.works-thumb-grid li.is-big{grid-column:1 / -1}
+.works-thumb-grid li.is-big .works-thumb{aspect-ratio:16 / 10}
 .detail-viewer,
 .works-viewer{
     display:none;
