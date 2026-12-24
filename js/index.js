@@ -163,7 +163,8 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
             {title:'해나 생일 굿즈', sub:'그립톡 · 핀버튼 · 포토카드 · 5장', img:'img/print_goods_haena.jpg', imgs:['img/print_goods_haena.jpg','img/print_goods_haena-1.jpg','img/print_goods_haena-2.jpg','img/print_goods_haena-3.jpg','img/print_goods_haena-4.jpg']},
             {title:'액자 01', sub:'액자 굿즈 · 3장', img:'img/print_goods_frame_01.jpg', imgs:['img/print_goods_frame_01.jpg','img/print_goods_frame_01-1.jpg','img/print_goods_frame_01-2.jpg']},
             {title:'액자 02', sub:'액자 굿즈 · 2장', img:'img/print_goods_frame_02.jpg', imgs:['img/print_goods_frame_02.jpg','img/print_goods_frame_02-1.jpg']},
-            {title:'컵', sub:'실사용 굿즈 · 3장', img:'img/print_goods_cup.jpg', imgs:['img/print_goods_cup.jpg','img/print_goods_cup-1.jpg','img/print_goods_cup-2.jpg']}]},
+            {title:'컵', sub:'실사용 굿즈 · 3장', img:'img/print_goods_cup.jpg', imgs:['img/print_goods_cup.jpg','img/print_goods_cup-1.jpg','img/print_goods_cup-2.jpg']},
+            {title:'팔찌 굿즈', sub:'완성 사진 · 착용 사진', img:'img/print_goods_bracelet.jpg', imgs:['img/print_goods_bracelet.jpg','img/print_goods_bracelet_photo.jpg']}]},
         museum: {title:'충남역사박물관 마을 지도', role:'지도 일러스트 제작', desc:'건물의 특징을 단순화한 일러스트로 마을 지도를 제작했고, 완성본은 충남역사박물관에 전시됐습니다.', stack:true, items:[
             {title:'전시 현장', sub:'충남역사박물관 전시 모습', img:'img/print_museum_exhibit.jpg', hero:true},
             {title:'완성본', sub:'실제 제작된 마을 지도', img:'img/print_museum_done.jpg'},
