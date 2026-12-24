@@ -137,14 +137,14 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
             {title:'X배너', sub:'현장 안내', img:'img/event_fair_xbanner.jpg'},
             {title:'제품 카테고리판', sub:'제품 안내', img:'img/event_fair_category.jpg'},
             {title:'컵', sub:'행사 굿즈', img:'img/event_fair_cup.jpg'}]},
-        ekmf: {title:'EKMF 신년파티', role:'행사 디자인', desc:'2025년과 2024년 신년파티의 포스터, 스토리, 굿즈, 카드뉴스를 제작했습니다.', items:[
-            {title:'2025 포스터', sub:'디자인 · 현장 사진', img:'img/print_promo_poster_02.jpg', imgs:['img/print_promo_poster_02.jpg','img/print_promo_poster_02_photo.jpg']},
-            {title:'2025 스토리', sub:'인스타그램 스토리', img:'img/event_ekmf_2025_story.jpg'},
-            {title:'2025 팔찌', sub:'완성 사진 · 착용 사진', img:'img/print_goods_bracelet.jpg', imgs:['img/print_goods_bracelet.jpg','img/print_goods_bracelet_photo.jpg']},
-            {title:'2025 카드뉴스', sub:'6장 · 좌우로 넘겨보기', img:'img/web_cardnews_04.png', slides:['img/web_cardnews_04.png','img/web_cardnews_04-1.jpg','img/web_cardnews_04-2.jpg','img/web_cardnews_04-3.jpg','img/web_cardnews_04-4.jpg','img/web_cardnews_04-5.jpg']},
-            {title:'2024 포스터', sub:'디자인 · 현장 사진', img:'img/print_promo_poster_01.jpg', imgs:['img/print_promo_poster_01.jpg','img/print_promo_poster_01_photo.jpg']},
-            {title:'2024 인스타그램 스토리', sub:'인스타그램 스토리', img:'img/event_ekmf_2024_story.jpg'},
-            {title:'2024 카드뉴스', sub:'2장 · 좌우로 넘겨보기', img:'img/web_cardnews_07.jpg', slides:['img/web_cardnews_07.jpg','img/web_cardnews_07-1.jpg']}]},
+        ekmf: {title:'EKMF 신년파티', role:'행사 디자인', grouped:true, desc:'2025년과 2024년 신년파티의 포스터, 스토리, 굿즈, 카드뉴스를 제작했습니다.', items:[
+            {title:'2025 포스터', year:'2025', big:true, sub:'디자인 · 현장 사진', img:'img/print_promo_poster_02_photo.jpg', imgs:['img/print_promo_poster_02.jpg','img/print_promo_poster_02_photo.jpg']},
+            {title:'2025 스토리', year:'2025', sub:'인스타그램 스토리', img:'img/event_ekmf_2025_story.jpg'},
+            {title:'2025 팔찌', year:'2025', sub:'완성 사진 · 착용 사진', img:'img/print_goods_bracelet_photo.jpg', imgs:['img/print_goods_bracelet.jpg','img/print_goods_bracelet_photo.jpg']},
+            {title:'2025 카드뉴스', year:'2025', sub:'6장 · 좌우로 넘겨보기', img:'img/web_cardnews_04-1.jpg', slides:['img/web_cardnews_04.png','img/web_cardnews_04-1.jpg','img/web_cardnews_04-2.jpg','img/web_cardnews_04-3.jpg','img/web_cardnews_04-4.jpg','img/web_cardnews_04-5.jpg']},
+            {title:'2024 포스터', year:'2024', big:true, sub:'디자인 · 현장 사진', img:'img/print_promo_poster_01_photo.jpg', imgs:['img/print_promo_poster_01.jpg','img/print_promo_poster_01_photo.jpg']},
+            {title:'2024 인스타그램 스토리', year:'2024', sub:'인스타그램 스토리', img:'img/event_ekmf_2024_story.jpg'},
+            {title:'2024 카드뉴스', year:'2024', sub:'2장 · 좌우로 넘겨보기', img:'img/web_cardnews_07-1.jpg', slides:['img/web_cardnews_07.jpg','img/web_cardnews_07-1.jpg']}]},
         magazine: {title:'광고 홍보물 인쇄 디자인', role:'인쇄 홍보물 · 편집 디자인', desc:'유치원 홍보 전단지와 홍보 포스터, 잡지 담당 지면까지 인쇄 사양에 맞춰 제작했습니다.', hero:true, heroWide:true, heroImg:'img/print_magazine_stack.jpg', heroAlt:'실제 잡지들을 꽂아놓은 사진', items:[
             {title:'유치원 홍보 전단지', sub:'디자인 · 실사 사진', img:'img/print_promo_kindergarten.jpg', imgs:['img/print_promo_kindergarten.jpg','img/print_promo_kindergarten_photo.jpg']},
             {title:'홍보 포스터 01', sub:'디자인 · 실사 사진', img:'img/print_promo_poster_01.jpg', imgs:['img/print_promo_poster_01.jpg','img/print_promo_poster_01_photo.jpg']},
@@ -273,8 +273,17 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
             });
         }
         grid.innerHTML='';
+        grid.classList.toggle('is-grouped', !!project.grouped);
+        var lastYear='';
         project.items.forEach(function(item){
+            if(project.grouped && item.year && item.year!==lastYear){
+                lastYear=item.year;
+                var yearLi=document.createElement('li');
+                yearLi.className='works-year-label'; yearLi.textContent=item.year;
+                grid.appendChild(yearLi);
+            }
             var li=document.createElement('li');
+            if(item.big) li.className='is-big';
             var button=document.createElement('button');
             button.type='button'; button.className='works-thumb-card'+(key==='catalog'?' is-catalog':key==='cardnews'?' is-cardnews':'');
             button.innerHTML='<span class="works-thumb"><img src="'+item.img+'" alt="'+item.title+' 썸네일"></span><span class="works-item-title">'+item.title+'</span>';
