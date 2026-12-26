@@ -223,14 +223,14 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
                 var stackImg=document.createElement('img');stackImg.src=src;stackImg.alt=item.title+' '+(index+1)+'번째 이미지';
                 if(item.grid && index>=item.gridStart && index<=item.gridEnd){
                     if(!gridWrap){gridWrap=document.createElement('div');gridWrap.className='works-grid-images is-grid-'+item.grid;stack.appendChild(gridWrap);}
-                    gridWrap.appendChild(stackImg);
+                    if(item.pdfs && item.pdfs[index-item.gridStart]){
+                        var cell=document.createElement('div');cell.className='works-grid-cell';
+                        var pdf=item.pdfs[index-item.gridStart];
+                        var a=document.createElement('a');a.className='works-pdf-btn';a.href=pdf.href;a.target='_blank';a.rel='noopener';a.textContent=pdf.label;
+                        cell.appendChild(stackImg);cell.appendChild(a);gridWrap.appendChild(cell);
+                    }else{gridWrap.appendChild(stackImg);}
                 }else{gridWrap=null;stack.appendChild(stackImg);}
             });
-            if(item.pdfs && item.pdfs.length){
-                var pdfRow=document.createElement('div');pdfRow.className='works-pdf-row';
-                item.pdfs.forEach(function(pdf){var a=document.createElement('a');a.className='works-pdf-btn';a.href=pdf.href;a.target='_blank';a.rel='noopener';a.textContent=pdf.label;pdfRow.appendChild(a);});
-                stack.appendChild(pdfRow);
-            }
             stack.classList.add('is-visible');
         }else if(item.slides && item.slides.length){
             img.style.display='none';
