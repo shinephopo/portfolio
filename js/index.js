@@ -135,8 +135,8 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
             {title:'2026 티셔츠', year:'2026', sub:'디자인 · 실물 사진', img:'img/event_koba_2026_tshirt_photo.jpg', imgs:['img/event_koba_2026_tshirt.jpg','img/event_koba_2026_tshirt_photo.jpg']}]},
         fair: {title:'블스박람회', role:'현장 제작물 디자인', grouped:true, desc:'2024년 11월 12일 블스박람회의 엑스배너, 카테고리판, 스태프 명찰과 컵을 제작했습니다.', items:[
             {title:'엑스배너', year:'2024', big:true, sub:'현장 사진 · 6종', grid:2, gridStart:5, gridEnd:10, img:'img/event_fair_xbanner_main.jpg', imgs:['img/event_fair_xbanner_main.jpg','img/event_fair_scene_01.jpg','img/event_fair_scene_02.jpg','img/event_fair_scene_03.jpg','img/event_fair_scene_04.jpg','img/event_fair_xbanner.jpg','img/event_fair_xbanner-1.jpg','img/event_fair_xbanner-2.jpg','img/event_fair_xbanner-3.jpg','img/event_fair_xbanner-4.jpg','img/event_fair_xbanner-5.jpg']},
-            {title:'안내판 세트', year:'2024', sub:'카테고리판 8종 · 스태프 명찰', img:'img/event_fair_sign_main.jpg', imgs:['img/event_fair_sign_main.jpg','img/event_fair_namecard.jpg','img/event_fair_category.jpg','img/event_fair_category-1.jpg','img/event_fair_category-2.jpg','img/event_fair_category-3.jpg','img/event_fair_category-4.jpg','img/event_fair_category-5.jpg','img/event_fair_category-6.jpg','img/event_fair_category-7.jpg']},
-            {title:'컵', year:'2024', sub:'행사 굿즈 · 3장', img:'img/print_goods_cup.jpg', imgs:['img/print_goods_cup.jpg','img/print_goods_cup-1.jpg','img/print_goods_cup-2.jpg']}]},
+            {title:'안내판 세트', year:'2024', widePc:true, sub:'카테고리판 8종 · 스태프 명찰', img:'img/event_fair_sign_main.jpg', imgs:['img/event_fair_sign_main.jpg','img/event_fair_namecard.jpg','img/event_fair_category.jpg','img/event_fair_category-1.jpg','img/event_fair_category-2.jpg','img/event_fair_category-3.jpg','img/event_fair_category-4.jpg','img/event_fair_category-5.jpg','img/event_fair_category-6.jpg','img/event_fair_category-7.jpg']},
+            {title:'컵', year:'2024', widePc:true, sub:'행사 굿즈 · 3장', img:'img/print_goods_cup.jpg', imgs:['img/print_goods_cup.jpg','img/print_goods_cup-1.jpg','img/print_goods_cup-2.jpg']}]},
         ekmf: {title:'EKMF 신년파티', role:'행사 디자인', grouped:true, desc:'2025년과 2024년 신년파티의 포스터, 스토리, 굿즈, 카드뉴스를 제작했습니다.', items:[
             {title:'2025 포스터', year:'2025', big:true, sub:'디자인 · 현장 사진', img:'img/print_promo_poster_02_photo.jpg', imgs:['img/print_promo_poster_02.jpg','img/print_promo_poster_02_photo.jpg']},
             {title:'2025 스토리', year:'2025', sub:'인스타그램 스토리', img:'img/event_ekmf_2025_story.jpg'},
@@ -290,7 +290,7 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
                 grid.appendChild(yearLi);
             }
             var li=document.createElement('li');
-            if(item.big) li.className='is-big';
+            li.className=(item.big?'is-big ':'')+(item.widePc?'is-wide-pc':'');
             var button=document.createElement('button');
             button.type='button'; button.className='works-thumb-card'+(key==='catalog'?' is-catalog':key==='cardnews'?' is-cardnews':'');
             button.innerHTML='<span class="works-thumb"><img src="'+item.img+'" alt="'+item.title+' 썸네일"></span><span class="works-item-title">'+item.title+'</span>';
