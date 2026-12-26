@@ -221,7 +221,7 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
             item.imgs.forEach(function(src,index){
                 var stackImg=document.createElement('img');stackImg.src=src;stackImg.alt=item.title+' '+(index+1)+'번째 이미지';
                 if(item.grid && index>=item.gridStart && index<=item.gridEnd){
-                    if(!gridWrap){gridWrap=document.createElement('div');gridWrap.className='works-grid-images';gridWrap.style.gridTemplateColumns='repeat('+item.grid+', 1fr)';stack.appendChild(gridWrap);}
+                    if(!gridWrap){gridWrap=document.createElement('div');gridWrap.className='works-grid-images';stack.appendChild(gridWrap);}
                     gridWrap.appendChild(stackImg);
                 }else{gridWrap=null;stack.appendChild(stackImg);}
             });
