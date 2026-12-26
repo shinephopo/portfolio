@@ -135,7 +135,7 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
             {title:'할인쿠폰', sub:'프로모션', img:'img/event_koba_coupon.jpg'},
             {title:'X배너', sub:'현장 안내', img:'img/event_koba_xbanner.jpg'}]},
         fair: {title:'블스박람회', role:'현장 제작물 디자인', grouped:true, desc:'2024년 11월 12일 블스박람회의 엑스배너, 카테고리판, 스태프 명찰과 컵을 제작했습니다.', items:[
-            {title:'엑스배너', year:'2024', big:true, sub:'현장 안내 · 6종', img:'img/event_fair_xbanner_main.jpg', imgs:['img/event_fair_xbanner_main.jpg','img/event_fair_xbanner.jpg','img/event_fair_xbanner-1.jpg','img/event_fair_xbanner-2.jpg','img/event_fair_xbanner-3.jpg','img/event_fair_xbanner-4.jpg','img/event_fair_xbanner-5.jpg']},
+            {title:'엑스배너', year:'2024', big:true, sub:'현장 사진 · 6종', grid:2, gridStart:5, gridEnd:10, img:'img/event_fair_xbanner_main.jpg', imgs:['img/event_fair_xbanner_main.jpg','img/event_fair_scene_01.jpg','img/event_fair_scene_02.jpg','img/event_fair_scene_03.jpg','img/event_fair_scene_04.jpg','img/event_fair_xbanner.jpg','img/event_fair_xbanner-1.jpg','img/event_fair_xbanner-2.jpg','img/event_fair_xbanner-3.jpg','img/event_fair_xbanner-4.jpg','img/event_fair_xbanner-5.jpg']},
             {title:'안내판 세트', year:'2024', sub:'카테고리판 8종 · 스태프 명찰', img:'img/event_fair_sign_main.jpg', imgs:['img/event_fair_sign_main.jpg','img/event_fair_namecard.jpg','img/event_fair_category.jpg','img/event_fair_category-1.jpg','img/event_fair_category-2.jpg','img/event_fair_category-3.jpg','img/event_fair_category-4.jpg','img/event_fair_category-5.jpg','img/event_fair_category-6.jpg','img/event_fair_category-7.jpg']},
             {title:'컵', year:'2024', sub:'행사 굿즈 · 3장', img:'img/print_goods_cup.jpg', imgs:['img/print_goods_cup.jpg','img/print_goods_cup-1.jpg','img/print_goods_cup-2.jpg']}]},
         ekmf: {title:'EKMF 신년파티', role:'행사 디자인', grouped:true, desc:'2025년과 2024년 신년파티의 포스터, 스토리, 굿즈, 카드뉴스를 제작했습니다.', items:[
@@ -217,7 +217,14 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
         if(item.imgs && item.imgs.length){
             img.style.display='none';
             slideWrap.classList.remove('is-visible'); slideTrack.innerHTML='';
-            item.imgs.forEach(function(src,index){var stackImg=document.createElement('img');stackImg.src=src;stackImg.alt=item.title+' '+(index+1)+'번째 이미지';stack.appendChild(stackImg);});
+            var gridWrap=null;
+            item.imgs.forEach(function(src,index){
+                var stackImg=document.createElement('img');stackImg.src=src;stackImg.alt=item.title+' '+(index+1)+'번째 이미지';
+                if(item.grid && index>=item.gridStart && index<=item.gridEnd){
+                    if(!gridWrap){gridWrap=document.createElement('div');gridWrap.className='works-grid-images';gridWrap.style.gridTemplateColumns='repeat('+item.grid+', 1fr)';stack.appendChild(gridWrap);}
+                    gridWrap.appendChild(stackImg);
+                }else{gridWrap=null;stack.appendChild(stackImg);}
+            });
             stack.classList.add('is-visible');
         }else if(item.slides && item.slides.length){
             img.style.display='none';
