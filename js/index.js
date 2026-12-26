@@ -134,7 +134,7 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
             {title:'2026 엑스배너', year:'2026', sub:'디자인 · 현장 사진', img:'img/event_koba_2026_xbanner_scene.jpg', imgs:['img/event_koba_2026_xbanner.jpg','img/event_koba_2026_xbanner_scene.jpg']},
             {title:'2026 할인쿠폰', year:'2026', sub:'디자인 · 현장 사진', img:'img/event_koba_2026_coupon_scene.jpg', imgs:['img/event_koba_2026_coupon.jpg','img/event_koba_2026_coupon_scene.jpg']},
             {title:'2026 티셔츠', year:'2026', sub:'디자인 · 실물 사진', img:'img/event_koba_2026_tshirt_photo.jpg', imgs:['img/event_koba_2026_tshirt.jpg','img/event_koba_2026_tshirt_photo.jpg']},
-            {title:'2026 카탈로그', year:'2026', big:true, short:true, sub:'현장 사진 · 3종', img:'img/print_catalog_place.jpg', imgs:['img/print_catalog_place.jpg','img/print_catalog_waves_cover.jpg','img/print_catalog_birddog_cover.jpg','img/print_catalog_acousticline_cover.jpg']}]},
+            {title:'2026 카탈로그', year:'2026', big:true, short:true, grid:3, gridStart:1, gridEnd:3, sub:'현장 사진 · 3종', img:'img/print_catalog_place.jpg', imgs:['img/print_catalog_place.jpg','img/print_catalog_waves_cover.jpg','img/print_catalog_birddog_cover.jpg','img/print_catalog_acousticline_cover.jpg'], pdfs:[{label:'Waves PDF 보기',href:'pdf/catalog_waves.pdf'},{label:'BirdDog PDF 보기',href:'pdf/catalog_birddog.pdf'},{label:'Acousticline PDF 보기',href:'pdf/catalog_acousticline.pdf'}]}]},
         fair: {title:'블스박람회', role:'현장 제작물 디자인', grouped:true, desc:'2024년 11월 12일 블스박람회의 엑스배너, 카테고리판, 스태프 명찰과 컵을 제작했습니다.', items:[
             {title:'엑스배너', year:'2024', big:true, sub:'현장 사진 · 6종', grid:2, gridStart:5, gridEnd:10, img:'img/event_fair_xbanner_main.jpg', imgs:['img/event_fair_xbanner_main.jpg','img/event_fair_scene_01.jpg','img/event_fair_scene_02.jpg','img/event_fair_scene_03.jpg','img/event_fair_scene_04.jpg','img/event_fair_xbanner.jpg','img/event_fair_xbanner-1.jpg','img/event_fair_xbanner-2.jpg','img/event_fair_xbanner-3.jpg','img/event_fair_xbanner-4.jpg','img/event_fair_xbanner-5.jpg']},
             {title:'안내판 세트', year:'2024', widePc:true, sub:'카테고리판 8종 · 스태프 명찰', img:'img/event_fair_sign_main.jpg', imgs:['img/event_fair_sign_main.jpg','img/event_fair_namecard.jpg','img/event_fair_category.jpg','img/event_fair_category-1.jpg','img/event_fair_category-2.jpg','img/event_fair_category-3.jpg','img/event_fair_category-4.jpg','img/event_fair_category-5.jpg','img/event_fair_category-6.jpg','img/event_fair_category-7.jpg']},
@@ -222,10 +222,15 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
             item.imgs.forEach(function(src,index){
                 var stackImg=document.createElement('img');stackImg.src=src;stackImg.alt=item.title+' '+(index+1)+'번째 이미지';
                 if(item.grid && index>=item.gridStart && index<=item.gridEnd){
-                    if(!gridWrap){gridWrap=document.createElement('div');gridWrap.className='works-grid-images';stack.appendChild(gridWrap);}
+                    if(!gridWrap){gridWrap=document.createElement('div');gridWrap.className='works-grid-images is-grid-'+item.grid;stack.appendChild(gridWrap);}
                     gridWrap.appendChild(stackImg);
                 }else{gridWrap=null;stack.appendChild(stackImg);}
             });
+            if(item.pdfs && item.pdfs.length){
+                var pdfRow=document.createElement('div');pdfRow.className='works-pdf-row';
+                item.pdfs.forEach(function(pdf){var a=document.createElement('a');a.className='works-pdf-btn';a.href=pdf.href;a.target='_blank';a.rel='noopener';a.textContent=pdf.label;pdfRow.appendChild(a);});
+                stack.appendChild(pdfRow);
+            }
             stack.classList.add('is-visible');
         }else if(item.slides && item.slides.length){
             img.style.display='none';
