@@ -128,12 +128,12 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
             {title:'2025 현장 제작물', year:'2025', big:true, sub:'현수막 · 엑스배너 · QR판', img:'img/event_deity_2025_banners.jpg', imgs:['img/event_deity_2025_banners.jpg','img/event_deity_2025_scene_01.jpg','img/event_deity_2025_scene_02.jpg','img/event_deity_2025_scene_03.jpg']},
             {title:'2025 A3 포스터', year:'2025', sub:'디자인 · 현장 사진', img:'img/print_promo_poster_03_photo.jpg', imgs:['img/print_promo_poster_03.jpg','img/print_promo_poster_03_photo.jpg','img/event_deity_2025_poster_scene.jpg']},
             {title:'2025 카드뉴스', year:'2025', sub:'8장 · 좌우로 넘겨보기', viewerRatio:'4 / 5', img:'img/event_deity_2025_cardnews-1.jpg', slides:['img/event_deity_2025_cardnews.jpg','img/event_deity_2025_cardnews-1.jpg','img/event_deity_2025_cardnews-2.jpg','img/event_deity_2025_cardnews-3.jpg','img/event_deity_2025_cardnews-4.jpg','img/event_deity_2025_cardnews-5.jpg','img/event_deity_2025_cardnews-6.jpg','img/event_deity_2025_cardnews-7.jpg']}]},
-        koba: {title:'KOBA', role:'전시 제작물 디자인', desc:'부스 운영과 방문객 안내를 위한 전시 제작물입니다.', items:[
-            {title:'명패', sub:'부스 안내', img:'img/event_koba_nameplate.jpg'},
-            {title:'랙판넬', sub:'제품 전시', img:'img/event_koba_rackpanel.jpg'},
-            {title:'티셔츠', sub:'행사 굿즈', img:'img/event_koba_tshirt.jpg'},
-            {title:'할인쿠폰', sub:'프로모션', img:'img/event_koba_coupon.jpg'},
-            {title:'X배너', sub:'현장 안내', img:'img/event_koba_xbanner.jpg'}]},
+        koba: {title:'KOBA', role:'전시 제작물 디자인', grouped:true, desc:'2026년 KOBA 전시의 랙판넬, 엑스배너, 명패, 할인쿠폰과 티셔츠를 제작했습니다.', items:[
+            {title:'2026 랙판넬', year:'2026', big:true, sub:'12종 · 현장 사진', img:'img/event_koba_2026_rack_scene.jpg', imgs:['img/event_koba_2026_rack.jpg','img/event_koba_2026_rack_scene.jpg']},
+            {title:'2026 엑스배너', year:'2026', sub:'디자인 · 현장 사진', img:'img/event_koba_2026_xbanner_scene.jpg', imgs:['img/event_koba_2026_xbanner.jpg','img/event_koba_2026_xbanner_scene.jpg']},
+            {title:'2026 명패', year:'2026', sub:'디자인 · 현장 사진', img:'img/event_koba_2026_nameplate_scene_01.jpg', imgs:['img/event_koba_2026_nameplate.jpg','img/event_koba_2026_nameplate_scene_01.jpg','img/event_koba_2026_nameplate_scene_02.jpg']},
+            {title:'2026 할인쿠폰', year:'2026', sub:'디자인 · 현장 사진', img:'img/event_koba_2026_coupon_scene.jpg', imgs:['img/event_koba_2026_coupon.jpg','img/event_koba_2026_coupon_scene.jpg']},
+            {title:'2026 티셔츠', year:'2026', sub:'디자인 · 실물 사진', img:'img/event_koba_2026_tshirt_photo.jpg', imgs:['img/event_koba_2026_tshirt.jpg','img/event_koba_2026_tshirt_photo.jpg']}]},
         fair: {title:'블스박람회', role:'현장 제작물 디자인', grouped:true, desc:'2024년 11월 12일 블스박람회의 엑스배너, 카테고리판, 스태프 명찰과 컵을 제작했습니다.', items:[
             {title:'엑스배너', year:'2024', big:true, sub:'현장 사진 · 6종', grid:2, gridStart:5, gridEnd:10, img:'img/event_fair_xbanner_main.jpg', imgs:['img/event_fair_xbanner_main.jpg','img/event_fair_scene_01.jpg','img/event_fair_scene_02.jpg','img/event_fair_scene_03.jpg','img/event_fair_scene_04.jpg','img/event_fair_xbanner.jpg','img/event_fair_xbanner-1.jpg','img/event_fair_xbanner-2.jpg','img/event_fair_xbanner-3.jpg','img/event_fair_xbanner-4.jpg','img/event_fair_xbanner-5.jpg']},
             {title:'안내판 세트', year:'2024', sub:'카테고리판 8종 · 스태프 명찰', img:'img/event_fair_sign_main.jpg', imgs:['img/event_fair_sign_main.jpg','img/event_fair_namecard.jpg','img/event_fair_category.jpg','img/event_fair_category-1.jpg','img/event_fair_category-2.jpg','img/event_fair_category-3.jpg','img/event_fair_category-4.jpg','img/event_fair_category-5.jpg','img/event_fair_category-6.jpg','img/event_fair_category-7.jpg']},
