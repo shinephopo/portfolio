@@ -610,6 +610,8 @@ body.works-popup-open{
 .works-grid-images{display:grid;grid-template-columns:repeat(2, 1fr);gap:10px;width:min(760px,100%);margin:0 auto}
 @media (min-width:700px){.works-grid-images{grid-template-columns:repeat(3, 1fr)}}
 .works-grid-images img{width:100%}
+.works-grid-images.is-grid-3{grid-template-columns:repeat(3, 1fr)}
+.works-pdf-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;width:min(760px,100%);margin:0 auto}
 .hobby-template-card{cursor:pointer}
 .hobby-drawing-card{cursor:pointer}
 .hobby-drawing-card:focus-visible{outline:2px solid #222222;outline-offset:4px;border-radius:8px}
