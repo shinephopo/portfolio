@@ -294,6 +294,7 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
         }
         grid.innerHTML='';
         grid.classList.toggle('is-grouped', !!project.grouped);
+        grid.classList.toggle('is-banner-grid', key==='banner');
         var lastYear='';
         project.items.forEach(function(item){
             if(project.grouped && item.year && item.year!==lastYear){
@@ -305,7 +306,7 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
             var li=document.createElement('li');
             li.className=(item.big?'is-big ':'')+(item.widePc?'is-wide-pc ':'')+(item.short?'is-short':'');
             var button=document.createElement('button');
-            button.type='button'; button.className='works-thumb-card'+(key==='catalog'?' is-catalog':key==='cardnews'?' is-cardnews':'');
+            button.type='button'; button.className='works-thumb-card'+(key==='catalog'?' is-catalog':key==='cardnews'?' is-cardnews':key==='banner'?' is-banner':'');
             button.innerHTML='<span class="works-thumb"><img src="'+item.img+'" alt="'+item.title+' 썸네일"></span><span class="works-item-title">'+item.title+'</span>';
             button.addEventListener('click',function(){openViewer(item);});
             li.appendChild(button);
