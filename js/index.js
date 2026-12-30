@@ -128,14 +128,14 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
             {title:'2026 Deity 세미나', period:'2026.11.24', role:'카드뉴스 디자인', contribution:'100%', sub:'2026.11.24 · 기여도 100% · 7장', viewerRatio:'4 / 5', img:'img/web_cardnews_06.jpg', slides:['img/web_cardnews_06.jpg','img/web_cardnews_06-1.jpg','img/web_cardnews_06-2.jpg','img/web_cardnews_06-3.jpg','img/web_cardnews_06-4.jpg','img/web_cardnews_06-5.jpg','img/web_cardnews_06-6.jpg']},
             {title:'EKMF Spring Spectrum', period:'2024.03.25', role:'카드뉴스 디자인', contribution:'100%', sub:'2024.03.25 · 기여도 100% · 2장', img:'img/web_cardnews_07.jpg', slides:['img/web_cardnews_07.jpg','img/web_cardnews_07-1.jpg']},
             {title:'Focal · Harrison · iCON 프로모션', period:'2025.06', role:'카드뉴스 디자인', contribution:'100%', sub:'2025.06 · 기여도 100% · 4장', img:'img/web_cardnews_08.jpg', slides:['img/web_cardnews_08.jpg','img/web_cardnews_08-1.jpg','img/web_cardnews_08-2.jpg','img/web_cardnews_08-3.jpg']}]},
-        deity: {period:'2025.11 · 2026.11', contribution:'100%', title:'Deity 세미나', role:'행사 제작물 디자인', grouped:true, desc:'제품 이미지 다운로드와 해상도 보정, AI 스튜디오 컷 제작부터 디자인과 발주까지 전부 담당했습니다. 2025년 11월 19~24일, 2026년 11월 24~25일 · 기여도 100%.', items:[
+        deity: {hidePeriod:true, yearNotes:{'2026':'2026년 11월 26일','2025':'2025년 12월 1일 ~ 12월 10일'}, period:'2025.12 · 2026.11', contribution:'100%', title:'Deity 세미나', role:'행사 제작물 디자인', grouped:true, desc:'제품 이미지 다운로드와 해상도 보정, AI 스튜디오 컷 제작부터 디자인과 발주까지 전부 담당했습니다.', items:[
             {title:'2026 현장 제작물', year:'2026', big:true, sub:'현수막 · 엑스배너 · 추첨권', img:'img/event_deity_2026_banners.jpg', imgs:['img/event_deity_2026_banners.jpg','img/event_deity_2026_scene_01.jpg','img/event_deity_2026_scene_02.jpg','img/event_deity_2026_scene_03.jpg']},
             {title:'2026 A3 포스터', year:'2026', sub:'디자인 · 현장 사진', img:'img/event_deity_2026_poster_photo.jpg', imgs:['img/event_deity_2026_poster.jpg','img/event_deity_2026_poster_photo.jpg']},
             {title:'2026 카드뉴스', year:'2026', sub:'7장 · 좌우로 넘겨보기', viewerRatio:'4 / 5', img:'img/web_cardnews_06-1.jpg', slides:['img/web_cardnews_06.jpg','img/web_cardnews_06-1.jpg','img/web_cardnews_06-2.jpg','img/web_cardnews_06-3.jpg','img/web_cardnews_06-4.jpg','img/web_cardnews_06-5.jpg','img/web_cardnews_06-6.jpg']},
             {title:'2025 현장 제작물', year:'2025', big:true, sub:'현수막 · 엑스배너 · QR판', img:'img/event_deity_2025_banners.jpg', imgs:['img/event_deity_2025_banners.jpg','img/event_deity_2025_scene_01.jpg','img/event_deity_2025_scene_02.jpg','img/event_deity_2025_scene_03.jpg']},
             {title:'2025 A3 포스터', year:'2025', sub:'디자인 · 현장 사진', img:'img/print_promo_poster_03_photo.jpg', imgs:['img/print_promo_poster_03.jpg','img/print_promo_poster_03_photo.jpg','img/event_deity_2025_poster_scene.jpg']},
             {title:'2025 카드뉴스', year:'2025', sub:'8장 · 좌우로 넘겨보기', viewerRatio:'4 / 5', img:'img/event_deity_2025_cardnews-1.jpg', slides:['img/event_deity_2025_cardnews.jpg','img/event_deity_2025_cardnews-1.jpg','img/event_deity_2025_cardnews-2.jpg','img/event_deity_2025_cardnews-3.jpg','img/event_deity_2025_cardnews-4.jpg','img/event_deity_2025_cardnews-5.jpg','img/event_deity_2025_cardnews-6.jpg','img/event_deity_2025_cardnews-7.jpg']}]},
-        koba: {period:'2026', contribution:'확인 필요', title:'KOBA', role:'전시 제작물 디자인', grouped:true, desc:'2026년 KOBA 전시의 랙판넬, 명패, 엑스배너, 할인쿠폰, 티셔츠와 카탈로그를 제작했습니다.', items:[
+        koba: {period:'2026.04.21 ~ 05.06', contribution:'100%', title:'KOBA', role:'현장 인쇄물 · 카탈로그 디자인', grouped:true, desc:'2026년 5월 12~15일 KOBA 전시의 랙판넬, 명패, 엑스배너, 할인쿠폰, 티셔츠와 카탈로그를 제작했습니다. 현장 인쇄물은 4월 27일~5월 6일, 카탈로그 3권은 4월 21~24일 작업했습니다.', items:[
             {title:'2026 랙판넬 · 명패', year:'2026', big:true, sub:'판넬 12종 · 명패', img:'img/event_koba_2026_panel_main.jpg', imgs:['img/event_koba_2026_panel_main.jpg','img/event_koba_2026_rack_scene_01.jpg','img/event_koba_2026_rack_scene_02.jpg','img/event_koba_2026_nameplate_scene_01.jpg','img/event_koba_2026_nameplate_scene_02.jpg']},
             {title:'2026 엑스배너', year:'2026', sub:'디자인 · 현장 사진', img:'img/event_koba_2026_xbanner_scene.jpg', imgs:['img/event_koba_2026_xbanner.jpg','img/event_koba_2026_xbanner_scene.jpg']},
             {title:'2026 할인쿠폰', year:'2026', sub:'디자인 · 현장 사진', img:'img/event_koba_2026_coupon_scene.jpg', imgs:['img/event_koba_2026_coupon.jpg','img/event_koba_2026_coupon_scene.jpg']},
@@ -145,7 +145,7 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
             {title:'엑스배너', year:'2024', big:true, sub:'현장 사진 · 6종', grid:2, gridStart:5, gridEnd:10, img:'img/event_fair_xbanner_main.jpg', imgs:['img/event_fair_xbanner_main.jpg','img/event_fair_scene_01.jpg','img/event_fair_scene_02.jpg','img/event_fair_scene_03.jpg','img/event_fair_scene_04.jpg','img/event_fair_xbanner.jpg','img/event_fair_xbanner-1.jpg','img/event_fair_xbanner-2.jpg','img/event_fair_xbanner-3.jpg','img/event_fair_xbanner-4.jpg','img/event_fair_xbanner-5.jpg']},
             {title:'안내판 세트', year:'2024', widePc:true, sub:'카테고리판 8종 · 스태프 명찰', img:'img/event_fair_sign_main.jpg', imgs:['img/event_fair_sign_main.jpg','img/event_fair_namecard.jpg','img/event_fair_category.jpg','img/event_fair_category-1.jpg','img/event_fair_category-2.jpg','img/event_fair_category-3.jpg','img/event_fair_category-4.jpg','img/event_fair_category-5.jpg','img/event_fair_category-6.jpg','img/event_fair_category-7.jpg']},
             {title:'컵', year:'2024', sub:'행사 굿즈 · 3장', img:'img/print_goods_cup.jpg', imgs:['img/print_goods_cup.jpg','img/print_goods_cup-1.jpg','img/print_goods_cup-2.jpg']}]},
-        ekmf: {period:'2024.03 · 2025.01', contribution:'100%', title:'EKMF 신년파티', role:'개인 외주 · 컨셉 · 포스터 · 카드뉴스 · 스토리 · 굿즈 · 실색 선택', grouped:true, desc:'개인 외주로 디자인 컨셉을 정하고 포스터, 카드뉴스, 인스타그램 스토리, 굿즈 디자인과 실색까지 직접 골랐습니다. 2025년 1월 12~13일, 2024년 3월 23~25일 · 기여도 100%.', items:[
+        ekmf: {period:'2024.03 · 2025.01', contribution:'100%', title:'EKMF 신년파티', role:'컨셉 · 포스터 · 카드뉴스 · 스토리 · 굿즈 · 실색 선택', grouped:true, desc:'개인 외주로 디자인 컨셉을 정하고 포스터, 카드뉴스, 인스타그램 스토리, 굿즈 디자인과 실색까지 직접 골랐습니다. 2025년 1월 12~13일, 2024년 3월 23~25일 · 기여도 100%.', items:[
             {title:'2025 포스터', year:'2025', big:true, sub:'디자인 · 현장 사진', img:'img/print_promo_poster_02_photo.jpg', imgs:['img/print_promo_poster_02.jpg','img/print_promo_poster_02_photo.jpg']},
             {title:'2025 스토리', year:'2025', sub:'인스타그램 스토리', img:'img/event_ekmf_2025_story.jpg'},
             {title:'2025 팔찌', year:'2025', sub:'완성 사진 · 착용 사진', img:'img/print_goods_bracelet_photo.jpg', imgs:['img/print_goods_bracelet.jpg','img/print_goods_bracelet_photo.jpg']},
@@ -157,28 +157,28 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
             {title:'어린이 스튜디오 전단지', period:'2026.01.24~25', role:'인쇄 홍보물 디자인', contribution:'100%', sub:'2026.01.24~25 · 기여도 100% · 디자인 · 실사 사진', img:'img/print_promo_kindergarten.jpg', imgs:['img/print_promo_kindergarten.jpg','img/print_promo_kindergarten_photo.jpg']},
             {title:'EKMF Spring Spectrum', period:'2024.03.23', role:'인쇄 홍보물 디자인', contribution:'100%', sub:'2024.03.23 · 기여도 100% · 디자인 · 실사 사진', img:'img/print_promo_poster_01.jpg', imgs:['img/print_promo_poster_01.jpg','img/print_promo_poster_01_photo.jpg']},
             {title:'EKMF New Year Party', period:'2025.01.12', role:'인쇄 홍보물 디자인', contribution:'100%', sub:'2025.01.12 · 기여도 100% · 디자인 · 실사 사진', img:'img/print_promo_poster_02.jpg', imgs:['img/print_promo_poster_02.jpg','img/print_promo_poster_02_photo.jpg']},
-            {title:'Deity 동시 녹음의 모든 것', period:'확인 필요', role:'인쇄 홍보물 디자인', contribution:'100%', sub:'날짜 확인 필요 · 기여도 100% · 디자인 · 실사 사진', img:'img/print_promo_poster_03.jpg', imgs:['img/print_promo_poster_03.jpg','img/print_promo_poster_03_photo.jpg']},
+            {title:'Deity 동시 녹음의 모든 것', period:'2025.12.01', role:'인쇄 홍보물 디자인', contribution:'100%', sub:'2025.12.01 · 기여도 100% · 디자인 · 실사 사진', img:'img/print_promo_poster_03.jpg', imgs:['img/print_promo_poster_03.jpg','img/print_promo_poster_03_photo.jpg']},
             {title:'avMix 2027년 1월호 좌', period:'2026.12.08~10', role:'잡지 지면 디자인', contribution:'100%', date:'2026.12.08~10', brand:'avMix', product:'2027년 1월호 좌', img:'img/print_magazine_01.jpg'},
             {title:'avMix 2027년 1월호 우', period:'2026.12.14~15', role:'잡지 지면 디자인', contribution:'100%', date:'2026.12.14~15', brand:'avMix', product:'2027년 1월호 우', img:'img/print_magazine_02.jpg'},
-            {title:'잡지 지면 03', date:'확인 필요', brand:'확인 필요', product:'확인 필요', img:'img/print_magazine_03.jpg'},
-            {title:'잡지 지면 04', date:'확인 필요', brand:'확인 필요', product:'확인 필요', img:'img/print_magazine_04.jpg'},
-            {title:'잡지 지면 05', date:'확인 필요', brand:'확인 필요', product:'확인 필요', img:'img/print_magazine_05.jpg'},
-            {title:'잡지 지면 06', date:'확인 필요', brand:'확인 필요', product:'확인 필요', img:'img/print_magazine_06.jpg'},
-            {title:'잡지 지면 07', date:'확인 필요', brand:'확인 필요', product:'확인 필요', img:'img/print_magazine_07.jpg'},
-            {title:'잡지 지면 08', date:'확인 필요', brand:'확인 필요', product:'확인 필요', img:'img/print_magazine_08.jpg'}]},
-        catalog: {period:'확인 필요', contribution:'확인 필요', title:'카탈로그', role:'번역 레이아웃 · 신제품 페이지 제작', desc:'해외 카탈로그의 디자인 가이드를 유지하며 번역 레이아웃을 조정하고, 신제품 페이지를 같은 디자인으로 추가 제작했습니다.', hero:true, heroImg:'img/print_catalog_place.jpg', heroAlt:'카탈로그 현장 배치 사진', items:[
-            {title:'Waves 카탈로그', sub:'카탈로그 표지', img:'img/print_catalog_waves_cover.jpg', pdf:'pdf/catalog_waves.pdf'},
-            {title:'BirdDog 카탈로그', sub:'카탈로그 표지', img:'img/print_catalog_birddog_cover.jpg', pdf:'pdf/catalog_birddog.pdf'},
-            {title:'Acousticline 카탈로그', sub:'카탈로그 표지', img:'img/print_catalog_acousticline_cover.jpg', pdf:'pdf/catalog_acousticline.pdf'}]},
-        goods: {period:'2020.08 ~ 2026.12', contribution:'100%', title:'굿즈 제작', role:'굿즈 디자인 · 제작', desc:'캐릭터와 실사용 굿즈를 인쇄·제작 사양에 맞춰 완성했습니다.', items:[
-            {title:'개스터 티셔츠', sub:'날짜 확인 필요 · 기여도 100% · 3장', img:'img/print_goods_tshirt.jpg', imgs:['img/print_goods_tshirt.jpg','img/print_goods_tshirt-1.jpg','img/print_goods_tshirt-2.jpg']},
-            {title:'차뭉치 띠부띠부씰', sub:'날짜 확인 필요 · 기여도 100% · 3장', img:'img/print_goods_sticker_01.jpg', imgs:['img/print_goods_sticker_01.jpg','img/print_goods_sticker_01-1.jpg','img/print_goods_sticker_01-2.jpg']},
-            {title:'에코백', sub:'2026.03.02 · 기여도 100% · 6장', img:'img/print_goods_ecobag.jpg', imgs:['img/print_goods_ecobag.jpg','img/print_goods_ecobag-1.jpg','img/print_goods_ecobag-2.jpg','img/print_goods_ecobag-3.jpg','img/print_goods_ecobag-4.jpg','img/print_goods_ecobag-5.jpg']},
-            {title:'그립톡 및 포토카드', sub:'2026.12.24 · 기여도 100% · 5장', img:'img/print_goods_haena.jpg', imgs:['img/print_goods_haena.jpg','img/print_goods_haena-1.jpg','img/print_goods_haena-2.jpg','img/print_goods_haena-3.jpg','img/print_goods_haena-4.jpg']},
-            {title:'웨딩 드로잉 액자', sub:'2025.11.07~09 · 기여도 100% · 3장', img:'img/print_goods_frame_01.jpg', imgs:['img/print_goods_frame_01.jpg','img/print_goods_frame_01-1.jpg','img/print_goods_frame_01-2.jpg']},
-            {title:'아동 드로잉 액자', sub:'2020.08.10~12 · 기여도 100% · 2장', img:'img/print_goods_frame_02.jpg', imgs:['img/print_goods_frame_02.jpg','img/print_goods_frame_02-1.jpg']},
-            {title:'Manley 컵', sub:'날짜 확인 필요 · 기여도 100% · 3장', img:'img/print_goods_cup.jpg', imgs:['img/print_goods_cup.jpg','img/print_goods_cup-1.jpg','img/print_goods_cup-2.jpg']},
-            {title:'EKMF 입장 팔찌', sub:'2025.01.13 · 기여도 100% · 완성 사진 · 착용 사진', img:'img/print_goods_bracelet.jpg', imgs:['img/print_goods_bracelet.jpg','img/print_goods_bracelet_photo.jpg']}]},
+            {title:'avMix 2026년 10월호', period:'확인 필요', role:'잡지 지면 디자인', contribution:'100%', date:'확인 필요', brand:'avMix', product:'2026년 10월호', img:'img/print_magazine_03.jpg'},
+            {title:'avMix 2026년 07월호 우', period:'확인 필요', role:'잡지 지면 디자인', contribution:'100%', date:'확인 필요', brand:'avMix', product:'2026년 07월호 우', img:'img/print_magazine_04.jpg'},
+            {title:'avMix 2026년 07월호 좌', period:'확인 필요', role:'잡지 지면 디자인', contribution:'100%', date:'확인 필요', brand:'avMix', product:'2026년 07월호 좌', img:'img/print_magazine_05.jpg'},
+            {title:'avMix 2026년 01월호', period:'확인 필요', role:'잡지 지면 디자인', contribution:'100%', date:'확인 필요', brand:'avMix', product:'2026년 01월호', img:'img/print_magazine_06.jpg'},
+            {title:'avMix 2025년 11월호', period:'확인 필요', role:'잡지 지면 디자인', contribution:'100%', date:'확인 필요', brand:'avMix', product:'2025년 11월호', img:'img/print_magazine_07.jpg'},
+            {title:'avMix 2026년 02월호', period:'확인 필요', role:'잡지 지면 디자인', contribution:'100%', date:'확인 필요', brand:'avMix', product:'2026년 02월호', img:'img/print_magazine_08.jpg'}]},
+        catalog: {hideMeta:true, period:'2024.09 ~ 2026.04', contribution:'100%', title:'카탈로그', role:'번역 레이아웃 · 내용 수정 · 오탈자 검수', desc:'해외 카탈로그의 디자인 가이드를 유지하며 번역 레이아웃을 조정하고, 신제품 페이지를 같은 디자인으로 추가 제작했습니다.', hero:true, heroImg:'img/print_catalog_place.jpg', heroAlt:'카탈로그 현장 배치 사진', items:[
+            {title:'Waves 카탈로그', period:'2024.09.02 ~ 11.22', role:'번역 레이아웃 · 사진 자료 요청으로 기간 연장', contribution:'100%', sub:'카탈로그 표지', img:'img/print_catalog_waves_cover.jpg', pdf:'pdf/catalog_waves.pdf'},
+            {title:'BirdDog 카탈로그', period:'2024.09.02 ~ 09.23', role:'내용 수정 · 오탈자 검수', contribution:'100%', sub:'카탈로그 표지', img:'img/print_catalog_birddog_cover.jpg', pdf:'pdf/catalog_birddog.pdf'},
+            {title:'SEEBURG 카탈로그', period:'2026.04.21 ~ 04.24', role:'내용 수정 · 오탈자 검수', contribution:'100%', sub:'카탈로그 표지', img:'img/print_catalog_acousticline_cover.jpg', pdf:'pdf/catalog_acousticline.pdf'}]},
+        goods: {hideMeta:true, period:'2020.08 ~ 2026.12', contribution:'100%', title:'굿즈 제작', role:'굿즈 디자인 · 제작', desc:'캐릭터와 실사용 굿즈를 인쇄·제작 사양에 맞춰 완성했습니다.', items:[
+            {title:'개스터 티셔츠', period:'2024.12.09', role:'굿즈 디자인 · 제작', contribution:'100%', sub:'3장', img:'img/print_goods_tshirt.jpg', imgs:['img/print_goods_tshirt.jpg','img/print_goods_tshirt-1.jpg','img/print_goods_tshirt-2.jpg']},
+            {title:'차뭉치 띠부띠부씰', period:'2026.03.23', role:'굿즈 디자인 · 제작', contribution:'100%', sub:'3장', img:'img/print_goods_sticker_01.jpg', imgs:['img/print_goods_sticker_01.jpg','img/print_goods_sticker_01-1.jpg','img/print_goods_sticker_01-2.jpg']},
+            {title:'에코백', period:'2026.03.02', role:'굿즈 디자인 · 제작', contribution:'100%', sub:'6장', img:'img/print_goods_ecobag.jpg', imgs:['img/print_goods_ecobag.jpg','img/print_goods_ecobag-1.jpg','img/print_goods_ecobag-2.jpg','img/print_goods_ecobag-3.jpg','img/print_goods_ecobag-4.jpg','img/print_goods_ecobag-5.jpg']},
+            {title:'그립톡 및 포토카드', period:'2026.12.24', role:'굿즈 디자인 · 제작', contribution:'100%', sub:'5장', img:'img/print_goods_haena.jpg', imgs:['img/print_goods_haena.jpg','img/print_goods_haena-1.jpg','img/print_goods_haena-2.jpg','img/print_goods_haena-3.jpg','img/print_goods_haena-4.jpg']},
+            {title:'웨딩 드로잉 액자', period:'2025.11.07~09', role:'굿즈 디자인 · 제작', contribution:'100%', sub:'3장', img:'img/print_goods_frame_01.jpg', imgs:['img/print_goods_frame_01.jpg','img/print_goods_frame_01-1.jpg','img/print_goods_frame_01-2.jpg']},
+            {title:'아동 드로잉 액자', period:'2020.08.10~12', role:'굿즈 디자인 · 제작', contribution:'100%', sub:'2장', img:'img/print_goods_frame_02.jpg', imgs:['img/print_goods_frame_02.jpg','img/print_goods_frame_02-1.jpg']},
+            {title:'Manley 컵', period:'확인 필요', role:'굿즈 디자인 · 제작', contribution:'100%', sub:'3장', img:'img/print_goods_cup.jpg', imgs:['img/print_goods_cup.jpg','img/print_goods_cup-1.jpg','img/print_goods_cup-2.jpg']},
+            {title:'EKMF 입장 팔찌', period:'2025.01.13', role:'굿즈 디자인 · 제작', contribution:'100%', sub:'완성 사진 · 착용 사진', img:'img/print_goods_bracelet.jpg', imgs:['img/print_goods_bracelet.jpg','img/print_goods_bracelet_photo.jpg']}]},
         museum: {period:'2026.09', contribution:'70%', title:'충남역사박물관 마을 지도', role:'지도 일러스트 · 건물 드로잉 · 최종 확인 · 발주 요청', desc:'기여도 70%. 2026년 9월 4~5일 초안 완성, 9월 8일 컨펌 후 일부 건물 변경 드로잉, 9월 14일 의뢰 업체의 AI 처리 및 지도 가배치, 9월 15일 최종 비교 확인 후 발주 요청, 9월 18일 충남역사박물관에 전시됐습니다.', stack:true, items:[
             {title:'전시 현장', sub:'충남역사박물관 전시 모습', img:'img/print_museum_exhibit.jpg', hero:true},
             {title:'완성본', sub:'실제 제작된 마을 지도', img:'img/print_museum_done.jpg'},
@@ -275,6 +275,7 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
         document.getElementById('worksPopupRole').textContent=project.role;
         document.getElementById('worksPopupContribution').textContent=project.contribution||'확인 필요';
         document.querySelector('.works-meta').style.display=project.hideMeta?'none':'';
+        document.getElementById('worksPopupPeriod').parentElement.style.display=project.hidePeriod?'none':'';
         document.getElementById('worksPopupDesc').textContent=project.desc;
         var popupHero=document.getElementById('worksPopupHero');
         popupHero.classList.toggle('is-visible', !!project.hero);
@@ -308,6 +309,7 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
                 lastYear=item.year;
                 var yearLi=document.createElement('li');
                 yearLi.className='works-year-label'; yearLi.textContent=item.year;
+                if(project.yearNotes&&project.yearNotes[item.year]){var note=document.createElement('span');note.className='works-year-note';note.textContent=project.yearNotes[item.year];yearLi.appendChild(note);}
                 grid.appendChild(yearLi);
             }
             var li=document.createElement('li');
