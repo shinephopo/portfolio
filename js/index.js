@@ -154,7 +154,7 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
             {title:'2024 인스타그램 스토리', year:'2024', sub:'인스타그램 스토리', img:'img/event_ekmf_2024_story.jpg'},
             {title:'2024 카드뉴스', year:'2024', sub:'2장 · 좌우로 넘겨보기', img:'img/web_cardnews_07-1.jpg', slides:['img/web_cardnews_07.jpg','img/web_cardnews_07-1.jpg']}]},
         magazine: {hideMeta:true, period:'2024.03 ~ 2026.12', contribution:'100%', title:'광고 홍보물 인쇄 디자인', role:'인쇄 홍보물 · 편집 디자인', desc:'유치원 홍보 전단지와 홍보 포스터, 잡지 담당 지면까지 인쇄 사양에 맞춰 제작했습니다.', hero:true, heroWide:true, heroImg:'img/print_magazine_stack.jpg', heroAlt:'실제 잡지들을 꽂아놓은 사진', items:[
-            {title:'어린이 스튜디오 전단지', period:'2026.01.24~25', role:'인쇄 홍보물 디자인', contribution:'100%', sub:'2026.01.24~25 · 기여도 100% · 디자인 · 실사 사진', img:'img/print_promo_kindergarten.jpg', imgs:['img/print_promo_kindergarten.jpg','img/print_promo_kindergarten_photo.jpg']},
+            {title:'어린이 스튜디오 전단지', desc:'내용 기획 및 디자인 방향성 제시 후 전체 디자인 작업', period:'2026.01.24~25', role:'인쇄 홍보물 디자인', contribution:'100%', sub:'2026.01.24~25 · 기여도 100% · 디자인 · 실사 사진', img:'img/print_promo_kindergarten.jpg', imgs:['img/print_promo_kindergarten.jpg','img/print_promo_kindergarten_photo.jpg']},
             {title:'EKMF Spring Spectrum', period:'2024.03.23', role:'인쇄 홍보물 디자인', contribution:'100%', sub:'2024.03.23 · 기여도 100% · 디자인 · 실사 사진', img:'img/print_promo_poster_01.jpg', imgs:['img/print_promo_poster_01.jpg','img/print_promo_poster_01_photo.jpg']},
             {title:'EKMF New Year Party', period:'2025.01.12', role:'인쇄 홍보물 디자인', contribution:'100%', sub:'2025.01.12 · 기여도 100% · 디자인 · 실사 사진', img:'img/print_promo_poster_02.jpg', imgs:['img/print_promo_poster_02.jpg','img/print_promo_poster_02_photo.jpg']},
             {title:'Deity 동시 녹음의 모든 것', period:'2025.12.01', role:'인쇄 홍보물 디자인', contribution:'100%', sub:'2025.12.01 · 기여도 100% · 디자인 · 실사 사진', img:'img/print_promo_poster_03.jpg', imgs:['img/print_promo_poster_03.jpg','img/print_promo_poster_03_photo.jpg']},
@@ -221,7 +221,9 @@ document.querySelectorAll(".worksSwiper").forEach(function (swiperElement) {
         document.getElementById('worksViewerPeriod').textContent=item.period||'';
         document.getElementById('worksViewerRole').textContent=item.role||'';
         document.getElementById('worksViewerContribution').textContent=item.contribution||'';
-        document.getElementById('worksViewerSub').textContent=(item.date||item.brand||item.product) ? '광고일 '+(item.date||'확인 필요')+' · 브랜드 '+(item.brand||'확인 필요')+' · 제품명 '+(item.product||'확인 필요') : item.sub;
+        var viewerDesc=item.desc||'';
+        if(!viewerDesc && item.period && item.sub){viewerDesc=item.sub.replace(item.period,'').replace(/기여도\s*[^·]+/,'').replace(/날짜 확인 필요/,'').split('·').map(function(x){return x.trim();}).filter(Boolean).join(' · ');}
+        document.getElementById('worksViewerSub').textContent=item.period ? viewerDesc : ((item.date||item.brand||item.product) ? '광고일 '+(item.date||'확인 필요')+' · 브랜드 '+(item.brand||'확인 필요')+' · 제품명 '+(item.product||'확인 필요') : item.sub);
         var img=document.getElementById('worksLargeImg');
         var stack=document.getElementById('worksStackImages');
         stack.classList.remove('is-visible'); stack.innerHTML='';
