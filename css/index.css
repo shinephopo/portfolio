@@ -461,6 +461,7 @@ body.works-popup-open{
 .works-thumb-grid.is-grouped{grid-template-columns:repeat(3, 1fr)}
 .works-thumb-grid .works-year-label{grid-column:1 / -1;font-size:15px;font-weight:800;margin-top:10px}
 .works-thumb-grid .works-year-label:first-child{margin-top:0}
+.works-thumb-grid .works-year-note{font-size:12px;font-weight:400;color:#888;margin-left:8px}
 .works-thumb-grid li.is-big{grid-column:1 / -1}
 .works-thumb-grid li.is-big .works-thumb{aspect-ratio:4 / 3}
 .works-thumb-grid li.is-big.is-short .works-thumb{aspect-ratio:2 / 1}
